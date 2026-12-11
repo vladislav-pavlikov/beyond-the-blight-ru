@@ -1,5 +1,5 @@
 key,Русский,English
-#version,2026121201
+#version,2026121202
 # Shared button and label text reused across several screens
 ui.common.close,Закрыть,Close
 ui.common.back,Назад,Back
@@ -1110,7 +1110,7 @@ boss.roseglass,Страж Цветения,Bloomwarden
 boss.belfry,Певчий Похоронного Звона,Knell Cantor
 boss.inkbound,Запятнанный Кодекс,Blotted Codex
 ui.biome_clear.title,Область очищена!,Biome Cleared!
-ui.biome_clear.next,Следующая область,Next biome
+ui.biome_clear.next,Новая область,Next biome
 ui.biome_clear.continue,Далее,Continue
 ui.ending.title,"Скверна повержена, герой!","You've defeated the blight, hero!"
 ui.ending.peace,Наконец мир снова может жить спокойно.,The world can finally live in peace again.
