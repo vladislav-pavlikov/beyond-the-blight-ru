@@ -59,7 +59,8 @@ imperatives for buttons ("Играть", "Закрыть"), no "Вы".
 
 Biomes (stage.*, rendered UPPERCASE): FOREST = ЛЕС; LAVA = ЛАВА; GRAVEYARD (ossuary) = КЛАДБИЩЕ;
 Ossuary (band name in notes/headers) = Оссуарий; FROST (rime) = МОРОЗ; Rime = Изморозь;
-ROSEGLASS HOLLOW = РОЗОВОСТЕКОЛЬНАЯ ЛОЩИНА; DROWNED BELFRY = ЗАТОПЛЕННАЯ КОЛОКОЛЬНЯ;
+ROSEGLASS HOLLOW = ЛОЩИНА СТЕКЛЯННЫХ РОЗ; DROWNED BELFRY = ЗАТОПЛЕННАЯ ЗВОННИЦА;
+Biome names must fit the «Новые земли» banner: at most ~180 font units (ЛОЩИНА СТЕКЛЯННЫХ РОЗ = 177), no Й or Ё.
 INKBOUND ARCHIVE = АРХИВ ЧЕРНИЛ (not ЧЕРНИЛЬНЫЙ: the breve of Й hits the «Новые земли» line above the biome name).
 
 Bosses: First Interred = Первый Погребённый; Bloomwarden = Страж Цветения;
