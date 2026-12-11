@@ -60,7 +60,7 @@ imperatives for buttons ("Играть", "Закрыть"), no "Вы".
 Biomes (stage.*, rendered UPPERCASE): FOREST = ЛЕС; LAVA = ЛАВА; GRAVEYARD (ossuary) = КЛАДБИЩЕ;
 Ossuary (band name in notes/headers) = Оссуарий; FROST (rime) = МОРОЗ; Rime = Изморозь;
 ROSEGLASS HOLLOW = РОЗОВОСТЕКОЛЬНАЯ ЛОЩИНА; DROWNED BELFRY = ЗАТОПЛЕННАЯ КОЛОКОЛЬНЯ;
-INKBOUND ARCHIVE = ЧЕРНИЛЬНЫЙ АРХИВ.
+INKBOUND ARCHIVE = АРХИВ ЧЕРНИЛ (not ЧЕРНИЛЬНЫЙ: the breve of Й hits the «Новые земли» line above the biome name).
 
 Bosses: First Interred = Первый Погребённый; Bloomwarden = Страж Цветения;
 Knell Cantor = Певчий Похоронного Звона; Blotted Codex = Запятнанный Кодекс.

@@ -1,5 +1,5 @@
 key,Русский,English
-#version,2026121202
+#version,2026121203
 # Shared button and label text reused across several screens
 ui.common.close,Закрыть,Close
 ui.common.back,Назад,Back
@@ -123,7 +123,7 @@ stage.ossuary,КЛАДБИЩЕ,GRAVEYARD
 stage.rime,МОРОЗ,FROST
 stage.roseglass,РОЗОВОСТЕКОЛЬНАЯ ЛОЩИНА,ROSEGLASS HOLLOW
 stage.belfry,ЗАТОПЛЕННАЯ КОЛОКОЛЬНЯ,DROWNED BELFRY
-stage.inkbound,ЧЕРНИЛЬНЫЙ АРХИВ,INKBOUND ARCHIVE
+stage.inkbound,АРХИВ ЧЕРНИЛ,INKBOUND ARCHIVE
 stage.shard,СКВЕРНА,BLIGHT
 # Tutorials and minigames
 ui.lockpick.unlock,Взломать,Unlock
