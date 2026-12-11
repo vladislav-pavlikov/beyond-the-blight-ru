@@ -1,0 +1,56 @@
+Beyond The Blight — русская версия (фанатский перевод), v1.2.0
+=============================================================
+Страница мода: https://github.com/vladislav-pavlikov/beyond-the-blight-ru
+
+Что внутри
+----------
+- Перевод всего текста игры и пиксельный шрифт с кириллицей в стиле родного шрифта игры.
+- Работает через BepInEx 5 (загрузчик модов для Unity). Файлы игры не меняются,
+  поэтому обновления игры в Steam перевод не сносят.
+
+Установка (Windows)
+-------------------
+1. Steam → Beyond The Blight → Управление → Просмотреть локальные файлы.
+2. Скопируй ВСЁ содержимое этого архива в открывшуюся папку
+   (рядом с "Beyond The Blight.exe" должны оказаться winhttp.dll и папка BepInEx).
+3. Запусти игру: Настройки → Язык → Русский.
+
+Steam Deck / Linux (Proton)
+---------------------------
+Шаги 1–2 как выше, затем в свойствах игры в Steam, в «Параметрах запуска», впиши:
+    WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+macOS (CrossOver)
+-----------------
+Шаги 1–2 как выше (папка игры внутри бутылки, обычно
+~/Library/Application Support/CrossOver/Bottles/<бутылка>/drive_c/Program Files (x86)/Steam/steamapps/common/Beyond The Blight).
+Затем CrossOver → бутылка со Steam → «Настройки Wine» (Wine Configuration) →
+вкладка «Библиотеки» → добавь winhttp → «Изменить» → «Внешняя (Windows), затем встроенная».
+
+Обновления
+----------
+- Текст перевода обновляется сам: при запуске игры мод скачивает свежие ru.csv и fixes.csv
+  со страницы мода на GitHub. Скачиваются только текстовые таблицы, программный код — никогда.
+  Нет интернета — работает с последней скачанной или встроенной версией.
+- Отключить: после первого запуска открой BepInEx/config/btb.russian.cfg и поставь
+      AutoUpdate = false
+  Тогда мод использует только файлы из своей папки.
+- Новая версия самого мода выходит релизом на странице мода: скачай архив и замени
+  папку BepInEx/plugins/BtbRussian (BepInEx переустанавливать не нужно).
+
+Как удалить
+-----------
+Удали из папки игры winhttp.dll, doorstop_config.ini, .doorstop_version и папку BepInEx.
+
+Проверка, что мод загрузился
+----------------------------
+В BepInEx/LogOutput.log должны быть строки "Russian added: ... keys translated" и
+"Cyrillic fallback font added". Если что-то не работает — приложи этот файл к сообщению об ошибке.
+
+Состав
+------
+- BepInEx 5.4.23.6 — https://github.com/BepInEx/BepInEx (LGPL-2.1).
+- BepInEx/plugins/BtbRussian — плагин (BtbRussian.dll, исходник RussianLocalization.cs рядом),
+  перевод (ru.csv), fixes.csv (подписи, которые сама игра забыла локализовать) и шрифт
+  BTBPixelCyrillic.ttf (буквы, совпадающие с латиницей, взяты из родного шрифта игры Ari-W9500).
+- Это неофициальный перевод. Beyond The Blight принадлежит Midnight Steep.

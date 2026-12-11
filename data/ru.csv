@@ -1,0 +1,1221 @@
+key,Русский,English
+#version,2026121201
+# Shared button and label text reused across several screens
+ui.common.close,Закрыть,Close
+ui.common.back,Назад,Back
+ui.common.settings,Настройки,Settings
+ui.common.wishlist,В желаемое,Wishlist
+ui.common.discord,Discord,Discord
+ui.common.return_to_sanctuary,Вернуться в Святилище,Return To Sanctuary
+# Main menu
+ui.home.play,Играть,Play
+ui.home.exit,Выход,Exit
+ui.home.loading,ЗАГРУЗКА,LOADING
+ui.home.loading_percent,{0}%,{0}%
+# Save slots
+ui.save.new_game,Новая игра,New Game
+ui.save.delete_confirm,Удалить сохранение навсегда?,Delete this save forever?
+ui.save.delete,Удалить,Delete
+ui.save.cancel,Отмена,Cancel
+# Pause menu (Esc)
+ui.esc.resume,Продолжить,Resume
+ui.esc.main_menu,Главное меню,Main Menu
+ui.esc.exit_game,Выйти из игры,Exit Game
+# Settings screen
+settings.title,Настройки,Settings
+settings.section.sound,Звук,Sound
+settings.section.video,Видео,Video
+settings.section.general,Общие,General
+settings.audio.master,Общая,Master
+settings.audio.music,Музыка,Music
+settings.audio.sfx,Эффекты,SFX
+settings.video.screen_mode,Режим экрана,Screen Mode
+settings.video.target_fps,Лимит FPS,Target FPS
+settings.video.vsync,VSync,Vsync
+settings.general.floating_money_text,Числа монет,Floating Money Text
+settings.general.floating_damage_text,Числа урона,Floating Dmg Text
+settings.general.screen_shake,Тряска экрана,Screen Shake
+settings.general.head_bob,Покачивание камеры,Head Bob
+settings.language,Язык,Language
+settings.scale_multiplier,{0:0.0}x,{0:0.0}x
+settings.section.controls,Управление,Controls
+settings.video.resolution,Разрешение,Resolution
+settings.general.reduce_flashes,Меньше вспышек,Reduce Flashes
+settings.general.combat_particles,Боевые частицы,Combat Particles
+settings.controls.mouse_sensitivity,Чувствительность мыши,Mouse Sensitivity
+settings.controls.controller_rumble,Вибрация геймпада,Controller Rumble
+settings.controls.attack,Атака,Attack
+settings.controls.move_forward,Идти вперёд,Walk Forward
+settings.controls.move_back,Идти назад,Walk Back
+settings.controls.pet_skill,Навык спутника,Pet Skill
+settings.controls.inventory,Инвентарь,Inventory
+settings.controls.map,Карта,Map
+settings.controls.skill_1,Навык 1,Skill 1
+settings.controls.skill_2,Навык 2,Skill 2
+settings.controls.skill_3,Навык 3,Skill 3
+settings.controls.skill_4,Навык 4,Skill 4
+settings.controls.skill_5,Навык 5,Skill 5
+settings.controls.press_key,Нажми клавишу...,Press a key...
+settings.controls.reset,Сбросить управление,Reset Controls
+# Settings dropdown options
+settings.video.screen_mode.fullscreen,Полный экран,Full Screen
+settings.video.screen_mode.windowed,В окне,Windowed
+settings.video.fps.30,30,30
+settings.video.fps.60,60,60
+settings.video.fps.144,144,144
+settings.video.fps.240,240,240
+settings.video.fps.unlimited,Без ограничений,Unlimited
+# Heads-up display
+hud.auto,АВТО,AUTO
+hud.checkpoint_reached,КОНТРОЛЬНАЯ ТОЧКА,CHECKPOINT REACHED
+hud.currency.coins,<sprite name=coins>{0},<sprite name=coins>{0}
+hud.currency.crystals,<sprite name=crystals>{0},<sprite name=crystals>{0}
+hud.currency.generic,<sprite name={0}>{1},<sprite name={0}>{1}
+# Location banner
+location.sanctuary,Святилище,Sanctuary
+location.room,Комната {0}/{1}<br>{2},Room {0}/{1}<br>{2}
+location.boss,Босс,Boss
+location.corridor,Коридор,Corridor
+location.boss_corridor,Коридор<br>босса,Boss<br>Corridor
+# Run summary screen
+ui.run_end.title.victory,Босс повержен!,Boss Defeated!
+ui.run_end.title.defeat,Здоровье иссякло,Health Depleted
+ui.run_end.coins_gained,Получено монет,Coins Gained
+ui.run_end.gems_gained,Получено кристаллов,Gem Gained
+ui.run_end.rooms_cleared,Пройдено комнат,Rooms Cleared
+ui.run_end.enemies_killed,Убито врагов,Enemies Killed
+ui.run_end.chests_opened,Открыто сундуков,Chests Opened
+ui.run_end.damage_dealt,Нанесено урона,Damage Dealt
+ui.run_end.stat_line,{0}: {1},{0}: {1}
+# End of demo screen
+ui.thanks.title,Спасибо за игру!,Thanks For Playing!
+ui.thanks.desc,"Ты дошёл до конца демоверсии Beyond The Blight! Спасибо, что прошёл её до самого конца.\n\nЕсли тебе понравилось, добавь игру в список желаемого в Steam!","You've reached the end of the Beyond The Blight demo! We appreciate you sticking through to the end.\n\nIf you enjoyed playing, please consider wishlisting on steam!"
+# Inventory and item tooltips
+inventory.title,Инвентарь,Inventory
+inventory.equipment_title,Снаряжение,Equipment
+inventory.loot_title,Трофеи,Loot
+ui.item.level_short,Ур. {0},Lvl {0}
+ui.item.name_with_level,[Ур. {0}] {1},[Lvl {0}] {1}
+ui.item.stat_line,{0}{1} {2},{0}{1} {2}
+ui.item.stat_per_level, (+{0}/ур.), (+{0}/lvl)
+ui.item.stat_line_with_growth,{0}{1}{2} {3},{0}{1}{2} {3}
+ui.item.right_click_to_use,[ПКМ — использовать],[Right-Click to Use]
+ui.item.material_category,{0} (ранг {1}),{0} (Tier {1})
+# Weapon upgrade screen
+ui.weapon_upgrade.equipped,Экипировано,Equipped
+ui.weapon_upgrade.upgrade,УЛУЧШИТЬ,UPGRADE
+ui.weapon_upgrade.unlock,ОТКРЫТЬ,UNLOCK
+ui.weapon_upgrade.title,КУЗНЕЦ,BLACKSMITH
+ui.weapon_upgrade.locked_name,???,???
+ui.weapon_upgrade.level_progress,УР. {0}/{1},LV {0}/{1}
+ui.weapon_upgrade.level_max,УР. {0}/{1} МАКС.,LV {0}/{1} MAX
+ui.weapon_upgrade.damage_delta,+{0}x,+{0}x
+ui.weapon_upgrade.locked_damage,?.?x,?.?x
+ui.weapon_upgrade.card_owned,ПОЛУЧЕН,OWNED
+ui.weapon_upgrade.card_equipped,ЭКИПИРОВАН,EQUIPPED
+ui.weapon.damage_multiplier,{0}x,{0}x
+# Stage selector
+ui.stage_selector.title,Локации,Stages
+ui.stage_selector.travel,В путь,Travel
+stage.forest,ЛЕС,FOREST
+stage.lava,ЛАВА,LAVA
+stage.ossuary,КЛАДБИЩЕ,GRAVEYARD
+stage.rime,МОРОЗ,FROST
+stage.roseglass,РОЗОВОСТЕКОЛЬНАЯ ЛОЩИНА,ROSEGLASS HOLLOW
+stage.belfry,ЗАТОПЛЕННАЯ КОЛОКОЛЬНЯ,DROWNED BELFRY
+stage.inkbound,ЧЕРНИЛЬНЫЙ АРХИВ,INKBOUND ARCHIVE
+stage.shard,СКВЕРНА,BLIGHT
+# Tutorials and minigames
+ui.lockpick.unlock,Взломать,Unlock
+tutorial.lockpick.prompt,"Поверни штифт под нужным углом, чтобы взломать сундук.",Rotate the pin to the correct angle to unlock the chest.
+tutorial.mining.prompt,"Нажми на камень, чтобы начать добычу.\nВращай камень клавишами WASD. Нажимай на кристаллы, чтобы добыть их.",Click the rock to begin mining.\nUse WASD keys to rotate the rock. Click to mine the crystals.
+tutorial.mining.ore_prompt,WASD — вращать\n\nЩелчок — добыть,WASD - Rotate\n\nClick - Mine
+tutorial.walking.move,W/S — идти,W/S - Move
+tutorial.helper.blight_consumes,Скверна пожирает всё.,The blight consumes all.
+# Skill web
+ui.skill.level_progress,{0}/{1},{0}/{1}
+ui.skill.locked,Закрыто,Locked
+ui.skill.maxed,МАКС.,MAXED
+ui.skill.effect.percent,({0}% -> {1}%),({0}% -> {1}%)
+ui.skill.effect.flat,({0} -> {1}),({0} -> {1})
+ui.skill.effect.cooldown,Перезарядка: {0} с -> {1} с,Cooldown: {0}s -> {1}s
+ui.skill.effect.current.percent,(Сейчас: {0}%),(Current: {0}%)
+ui.skill.effect.current.flat,(Сейчас: {0}),(Current: {0})
+ui.skill.effect.current.cooldown,Перезарядка: {0} с,Cooldown: {0}s
+# Dungeon map
+ui.map.seed,Сид: {0},Seed: {0}
+# Enum display names - shown in the UI in place of the raw code identifier
+enum.room_type.Empty,Пусто,Empty
+enum.room_type.Combat,Бой,Combat
+enum.room_type.Chest,Сундук,Chest
+enum.room_type.Mining,Добыча,Mining
+enum.room_type.Event,Событие,Event
+enum.room_type.Shop,Лавка,Shop
+enum.room_type.Boss,Босс,Boss
+enum.room_type.CombatTier2,Бой (ранг 2),Combat Tier2
+enum.room_type.CombatTier3,Бой (ранг 3),Combat Tier3
+enum.room_type.CombatTier4,Бой (ранг 4),Combat Tier4
+enum.item_rarity.Common,Обычный,Common
+enum.item_rarity.Uncommon,Необычный,Uncommon
+enum.item_rarity.Rare,Редкий,Rare
+enum.item_rarity.Epic,Эпический,Epic
+enum.item_rarity.Legendary,Легендарный,Legendary
+enum.item_type.Equipment,Снаряжение,Equipment
+enum.item_type.Consumable,Расходник,Consumable
+enum.item_type.Material,Материал,Material
+enum.item_type.Quest,Задание,Quest
+enum.material_category.Ore,Руда,Ore
+enum.material_category.Wood,Древесина,Wood
+enum.material_category.Herb,Трава,Herb
+enum.material_category.Cloth,Ткань,Cloth
+enum.material_category.Gem,Кристалл,Gem
+enum.material_category.MonsterPart,Часть монстра,Monster Part
+# Player stat names - shown on equipment tooltips
+enum.player_stat_type.AwakenHero,Пробуждение героя,Awaken Hero
+enum.player_stat_type.BaseInvincibility,Базовое здоровье,Base Health
+enum.player_stat_type.AttackInvincibilityArmor,Выносливость в бою,Attack Armor
+enum.player_stat_type.LockpickInvincibilityArmor,Выносливость при взломе,Lockpick Armor
+enum.player_stat_type.MineInvincibilityArmor,Выносливость при добыче,Mining Armor
+enum.player_stat_type.TravelInvincibilityArmor,Выносливость в пути,Travel Armor
+enum.player_stat_type.AttackInviciblityStealChance,Шанс похищения здоровья,Health Steal Chance
+enum.player_stat_type.AttackInvincibilityStealAmount,Объём похищения здоровья,Health Steal Amount
+enum.player_stat_type.BaseDamage,Базовый урон,Base Damage
+enum.player_stat_type.CritChance,Шанс крита,Crit Chance
+enum.player_stat_type.CritDamage,Критический урон,Crit Damage
+enum.player_stat_type.ChainLightningUnlocked,Цепная молния,Chain Lightning Unlocked
+enum.player_stat_type.ChainLightningChance,Шанс цепной молнии,Chain Lightning Chance
+enum.player_stat_type.ChainLightningDamage,Урон цепной молнии,Chain Lightning Damage
+enum.player_stat_type.ChainLightningNum,Число цепных молний,Chain Lightning Num
+enum.player_stat_type.WeaknessExploitUnlocked,Удар в слабое место,Weakness Exploit Unlocked
+enum.player_stat_type.WeaknessExploitMultiplier,Множитель урона по слабым местам,Weakness Exploit Multiplier
+enum.player_stat_type.WeaknessExploitComboUnlocked,Комбо по слабым местам,Weakness Exploit Combo Unlocked
+enum.player_stat_type.WeaknessExploitPerComboMultiplier,Множитель за комбо по слабым местам,Weakness Exploit Per Combo Multiplier
+enum.player_stat_type.WeaknessExploitCooldown,Перезарядка слабого места,Weakness Exploit Cooldown
+enum.player_stat_type.WeaknessExploitRespawnChance,Шанс нового слабого места,Weakness Exploit Respawn Chance
+enum.player_stat_type.AttackSpeed,Скорость атаки,Attack Speed
+enum.player_stat_type.AutoAttackUnlocked,Автоатака,Auto Attack Unlocked
+enum.player_stat_type.AutoAttackTargetsWeakness,Автоатака по слабым местам,Auto Attack Targets Weakness
+enum.player_stat_type.CoinDroppedPerEnemy,Монет с врага,Coin Dropped Per Enemy
+enum.player_stat_type.CoinMultiplier,Множитель монет,Coin Multiplier
+enum.player_stat_type.ChestMultiplier,Множитель сундуков,Chest Multiplier
+enum.player_stat_type.MiningMultiplier,Множитель добычи,Mining Multiplier
+enum.player_stat_type.CorridorCoinsUnlocked,Монеты в коридорах,Corridor Coins Unlocked
+enum.player_stat_type.CorridorCoinsChance,Шанс монет в коридорах,Corridor Coins Chance
+enum.player_stat_type.CorridorCoinsAmount,Ценность монет в коридорах,Corridor Coins Amount
+enum.player_stat_type.CorridorFruitUnlocked,Плоды в коридорах,Corridor Fruit Unlocked
+enum.player_stat_type.CorridorFruitChance,Шанс плодов в коридорах,Corridor Fruit Chance
+enum.player_stat_type.CorridorFruitAmount,Лечение от плодов в коридорах,Corridor Fruit Amount
+enum.player_stat_type.ChestDifficultyMultiplier,Множитель сложности сундуков,Chest Difficulty Multiplier
+enum.player_stat_type.StartingMasterKeys,Мастер-ключи на старте,Starting Master Keys
+enum.player_stat_type.StartWithChestHintUnlocked,Подсказка сундука на старте,Start With Chest Hint Unlocked
+enum.player_stat_type.ChestHintShrinkAmount,Сужение подсказки сундука,Chest Hint Shrink Amount
+enum.player_stat_type.ChestStartingSizeMultiplier,Множитель начального размера подсказки,Chest Starting Size Multiplier
+enum.player_stat_type.MiningDamage,Урон при добыче,Mining Damage
+enum.player_stat_type.MiningGemNum,Кристаллов в руде,Mining Gem Num
+enum.player_stat_type.BackpackLevel,Уровень рюкзака,Backpack Level
+enum.player_stat_type.ChestRoomChance,Шанс комнаты с сундуком,Chest Room Chance
+enum.player_stat_type.MiningRoomChance,Шанс комнаты добычи,Mining Room Chance
+enum.player_stat_type.MapUnlocked,Карта,Map Unlocked
+enum.player_stat_type.EnemyPerRoom,Врагов в комнате,Enemy Per Room
+enum.player_stat_type.MovementSpeed,Скорость передвижения,Movement Speed
+enum.player_stat_type.RoomCheckpoint,Контрольная точка,Room Checkpoint
+enum.player_stat_type.CorridorCoinHover,Сбор монет наведением,Corridor Coin Hover
+enum.player_stat_type.AutoWalkUnlocked,Автоходьба,Auto Walk Unlocked
+enum.player_stat_type.AutoPickupUnlocked,Автосбор,Auto Pickup Unlocked
+enum.player_stat_type.CatPetUnlocked,Кот,Cat Pet Unlocked
+enum.player_stat_type.CatPetDamage,Урон кота,Cat Pet Damage
+enum.player_stat_type.CatPetTargetNum,Целей кота,Cat Pet Target Num
+enum.player_stat_type.CatPetAttackReq,Атак до пассивки кота,Cat Pet Attack Req
+enum.player_stat_type.CatPetAttackChargeReq,Атак до заряда кота,Cat Pet Attack Charge Req
+enum.player_stat_type.CatSkillDuration,Длительность навыка кота,Cat Skill Duration
+enum.player_stat_type.BatUnlocked,Летучая мышь,Bat Unlocked
+enum.player_stat_type.BatOrbSpawnChance,Шанс сферы,Bat Orb Spawn Chance
+enum.player_stat_type.BatOrbHealAmount,Лечение сферы,Bat Orb Heal Amount
+enum.player_stat_type.BatSkillSpawnNum,Сфер от навыка,Bat Skill Spawn Num
+enum.player_stat_type.BatAttackChargeReq,Атак до заряда летучей мыши,Bat Attack Charge Req
+enum.player_stat_type.BerserkCooldown,Перезарядка Берсерка,Berserk Cooldown
+enum.player_stat_type.BerserkDuration,Длительность Берсерка,Berserk Duration
+enum.player_stat_type.BerserkDamageBonusPercent,Бонус урона Берсерка,Berserk Damage Bonus Percent
+enum.player_stat_type.BerserkAttackSpeedBonusPercent,Бонус скорости атаки Берсерка,Berserk Attack Speed Bonus Percent
+enum.player_stat_type.BerserkUnlocked,Берсерк,Berserk Unlocked
+enum.player_stat_type.BerserkAttackChargeReq,Атак до заряда Берсерка,Berserk Attack Charge Req
+enum.player_stat_type.ShardDropCount,Выпадение осколков,Shard Drop Count
+enum.player_stat_type.ShardValue,Ценность осколков,Shard Value
+enum.player_stat_type.GemLuck,Удача самоцветов,Gem Luck
+enum.player_stat_type.EventRoomChance,Шанс комнаты события,Event Room Chance
+enum.player_stat_type.AltarDamageBonus,Бонус урона алтаря,Altar Damage Bonus
+enum.player_stat_type.BargainHealthDiscount,Скидка здоровья в сделках,Bargain Health Discount
+enum.player_stat_type.VaultCoinBonus,Бонус монет хранилища,Vault Coin Bonus
+enum.player_stat_type.CurseCombatReduction,Ослабление проклятия,Curse Combat Reduction
+enum.player_stat_type.BatOrbHealBonus,Бонус лечения сфер,Bat Orb Heal Bonus
+enum.player_stat_type.ChestCrystalMultiplier,Множитель кристаллов из сундуков,Chest Crystal Multiplier
+enum.player_stat_type.GemEnergyBonus,Бонус энергии самоцветов,Gem Energy Bonus
+enum.player_stat_type.GemPowerBonus,Бонус силы самоцветов,Gem Power Bonus
+enum.player_stat_type.ShardPullDiscount,Скидка на призыв,Shard Pull Discount
+enum.player_stat_type.OvercritChance,Шанс сверхкрита,Overcrit Chance
+enum.player_stat_type.EliteBountyCoinValue,Ценность монет за элиту,Elite Kill Coin Value
+enum.player_stat_type.LuckyCoinValue,Ценность удачных монет,Lucky Coin Value
+enum.player_stat_type.CritKillCoinValue,Ценность монет за крит. убийство,Critical Kill Coin Value
+enum.player_stat_type.TollCoinValue,Ценность монет за каждое 3-е убийство,Third Kill Coin Value
+enum.player_stat_type.StreakCoinValue,Ценность монет за серию убийств,Kill Streak Coin Value
+enum.player_stat_type.GemSocketCoinValue,Ценность монет за вставленный самоцвет,Coin Value per Socketed Gem
+enum.player_stat_type.ThirdStrikeDamage,Урон каждого 3-го удара,Third Strike Damage
+enum.player_stat_type.CritStrikeDamage,Бонус урона крит. удара,Critical Strike Bonus Damage
+enum.player_stat_type.MomentumDamage,Урон натиска,Momentum Damage
+enum.player_stat_type.LuckyStrikeDamage,Урон удачного удара,Lucky Strike Damage
+enum.player_stat_type.BerserkStrikeDamage,Урон ударов Берсерка,Berserk Strike Damage
+enum.player_stat_type.CompanionDamage,Урон за спутника,Damage per Companion
+enum.player_stat_type.SecondWindHealth,Здоровье при воскрешении,Revive Health
+enum.player_stat_type.CheckpointHealth,Здоровье на контрольной точке,Checkpoint Health
+enum.player_stat_type.KillHealHealth,Здоровье за убийство,Health per Kill
+enum.player_stat_type.RoomClearHealth,Здоровье за зачистку комнаты,Health per Cleared Room
+enum.player_stat_type.CompanionHealth,Здоровье за спутника,Health per Companion
+enum.player_stat_type.LastStandHits,Блоки урона,Damage Blocks
+enum.player_stat_type.CrackedGemMiningDamage,Урон по треснувшим кристаллам,Cracked Gem Mining Damage
+enum.player_stat_type.ThirdStrikeMiningDamage,Урон каждого 3-го удара при добыче,Third Strike Mining Damage
+enum.player_stat_type.LuckyGemOreValue,Ценность руды удачного кристалла,Lucky Gem Ore Value
+enum.player_stat_type.LastGemOreValue,Ценность руды последнего кристалла,Last Gem Ore Value
+enum.player_stat_type.GemSocketOreValue,Ценность руды за вставленный самоцвет,Ore Value per Socketed Gem
+enum.player_stat_type.StreakGemOreValue,Ценность руды за серию кристаллов,Gem Streak Ore Value
+enum.player_stat_type.BossArmor,Выносливость против босса,Boss Armor
+enum.player_stat_type.Shatter,Урон от дробления,Shatter Damage
+# Dialogue - spoken by the helper NPC
+dialogue.tutorialdialogueset1.0,Скверна поглотила всё.,The blight has consumed all.
+dialogue.tutorialdialogueset1.1,"Ты — наша последняя надежда, герой.","You're our last hope, hero."
+dialogue.tutorialdialogueset1.2,Отправляйся в путь и уничтожь источник Скверны.,Journey out to take down the source of the blight.
+dialogue.tutorialdialogueset2.0,"С возвращением, герой.",Welcome back hero.
+dialogue.tutorialdialogueset2.1,"Тебе нужно стать сильнее, чтобы добраться до источника Скверны.",You need to get stronger to reach the source of the blight.
+dialogue.tutorialdialogueset2.2,"Нажми на башню улучшений, чтобы стать сильнее.",Click on the upgrade tower to power up.
+# Weapons
+weapon.1_woody.name,Деревяшка,Woody
+weapon.2_steely.name,Стальнушка,Steely
+weapon.3_excalibur.name,Экскалибур,Excalibur
+weapon.4_durendal.name,Дюрандаль,Durendal
+weapon.5_neon.name,Неон,Neon
+weapon.6_void.name,Пустота,Void
+weapon.7_graveglass.name,Могильное Стекло,Graveglass
+weapon.8_starless.name,Беззвёздный,Starless
+weapon.9_rimefang.name,Клык Изморози,Rimefang
+weapon.10_winterheart.name,Сердце Зимы,Winterheart
+weapon.11_prismshard.name,Призменный Осколок,Prismshard
+weapon.12_tidebreaker.name,Волнолом,Tidebreaker
+weapon.13_inkfang.name,Чернильный Клык,Inkfang
+weapon.14_blightbreaker.name,Сокрушитель Скверны,Blightbreaker
+# Items
+item.1_excalibur.name,Экскалибур,Excalibur
+item.1_excalibur.desc,Меч героя.,The heroes sword.
+item.2_digger.name,Копатель,Digger
+item.3_arcwave.name,Дуговая волна,Arcwave
+# Skills
+skill.skilldataset_1.name,Пробуждение героя,Awaken Hero
+skill.skilldataset_2.name,Больше урона,Damage Up
+skill.skilldataset_2.desc,Увеличивает базовый урон.,Increase your base damage.
+skill.skilldataset_2_copy.name,Больше урона,Damage Up
+skill.skilldataset_2_copy.desc,Увеличивает базовый урон.,Increase your base damage.
+skill.skilldataset_3.name,Шанс крита,Crit Chance
+skill.skilldataset_3.desc,Повышает шанс нанести критический удар.,Increase your chance to land a critical hit
+skill.skilldataset_4.name,Новый навык 4,New Skill 4
+skill.skilldataset_5.name,Здоровье для атак,Attack Health
+skill.skilldataset_6.name,Новый навык 6,New Skill 6
+skill.skilldataset_7.name,Удар в слабое место,Weakness Exploit
+skill.skilldataset_7.desc,На врагах видны слабые места: попадание по ним наносит доп. урон.,"Weak points become visible on enemies, dealing extra damage on hit."
+skill.skilldataset_8.name,Урон по слабым местам,Weakness Efficiency
+skill.skilldataset_8.desc,Увеличивает бонусный урон по слабым местам врагов.,Increase bonus damage when hitting enemy weakness.
+skill.skilldataset_8_copy.name,Урон по слабым местам,Weakness Efficiency
+skill.skilldataset_8_copy.desc,Увеличивает бонусный урон по слабым местам врагов.,Increase bonus damage when hitting enemy weakness.
+skill.skilldataset_9.name,Комбо по слабым местам,Weakness Combo
+skill.skilldataset_10.name,Критический урон,Crit Damage
+skill.skilldataset_10.desc,Увеличивает множитель критического урона.,Increase your crit damage multiplier.
+skill.skilldataset_10_copy.name,Критический урон,Crit Damage
+skill.skilldataset_10_copy.desc,Увеличивает множитель критического урона.,Increase your crit damage multiplier.
+skill.skilldataset_11.name,Мастер комбо,Combo Master
+skill.skilldataset_12.name,Глубокие карманы,Deeper Pockets
+skill.skilldataset_12.desc,Враги роняют больше монет.,Increase the number of coins enemies drop.
+skill.skilldataset_12_copy.name,Глубокие карманы,Deeper Pockets
+skill.skilldataset_12_copy.desc,Враги роняют больше монет.,Increase the number of coins enemies drop.
+skill.skilldataset_13.name,Больше здоровья,More Health
+skill.skilldataset_13.desc,Каждый забег начинается с большим запасом здоровья.,Start each journey with more health.
+skill.skilldataset_13_copy.name,Больше здоровья,More Health
+skill.skilldataset_13_copy.desc,Каждый забег начинается с большим запасом здоровья.,Start each journey with more health.
+skill.skilldataset_14.name,Выносливость в бою,Attack Armor
+skill.skilldataset_14.desc,Атаки тратят меньше здоровья.,Reduced damage taken when attacking.
+skill.skilldataset_14_copy.name,Выносливость в бою,Attack Armor
+skill.skilldataset_14_copy.desc,Атаки тратят меньше здоровья.,Reduced damage taken when attacking.
+skill.skilldataset_15.name,Похититель здоровья,Health Stealer
+skill.skilldataset_15.desc,Шанс восстановить здоровье при атаке врагов.,Chance to gain health when attacking enemies.
+skill.skilldataset_16.name,Мастер похищения,Steal Mastery
+skill.skilldataset_17.name,Больше урона,Damage Up
+skill.skilldataset_17.desc,Увеличивает урон.,Increase your damage
+skill.skilldataset_18.name,Цепная молния,Chain Lightning
+skill.skilldataset_18.desc,Шанс вызвать цепную молнию при атаке.,Chance to trigger chain lightning when attacking.
+skill.skilldataset_19.name,Шанс молнии,Lightning Chance
+skill.skilldataset_19.desc,Повышает шанс срабатывания цепной молнии.,Increase the trigger chance of chain lightning.
+skill.skilldataset_20.name,Урон молнии,Lightning Damage
+skill.skilldataset_20.desc,Увеличивает урон каждой цепной молнии.,Increase the damage of each chain lightning
+skill.skilldataset_21.name,Цели молнии,Lightning Num
+skill.skilldataset_21.desc,Увеличивает число звеньев цепной молнии.,Increase the number of lightning chains.
+skill.skilldataset_21_copy.name,Цели молнии,Lightning Num
+skill.skilldataset_21_copy.desc,Увеличивает число звеньев цепной молнии.,Increase the number of lightning chains.
+skill.skilldataset_21_copy_copy.name,Цели молнии,Lightning Num
+skill.skilldataset_21_copy_copy.desc,Увеличивает число звеньев цепной молнии.,Increase the number of lightning chains.
+skill.skilldataset_22.name,Больше урона,Damage Up
+skill.skilldataset_22.desc,Увеличивает урон.,Increase your damage
+skill.skilldataset_23.name,Ценность монет,Coin Value
+skill.skilldataset_23.desc,Повышает ценность всех монет.,Increase the value of all coins.
+skill.skilldataset_23_copy.name,Ценность монет,Coin Value
+skill.skilldataset_23_copy.desc,Повышает ценность всех монет.,Increase the value of all coins.
+skill.skilldataset_23_copy_copy.name,Ценность монет,Coin Value
+skill.skilldataset_23_copy_copy.desc,Повышает ценность всех монет.,Increase the value of all coins.
+skill.skilldataset_24.name,Урон при добыче,Mining Damage
+skill.skilldataset_24.desc,Наносит больше урона по руде.,Deal more damages to ores.
+skill.skilldataset_24_copy.name,Урон при добыче,Mining Damage
+skill.skilldataset_24_copy.desc,Наносит больше урона по руде.,Deal more damages to ores.
+skill.skilldataset_24_copy_copy.name,Урон при добыче,Mining Damage
+skill.skilldataset_24_copy_copy.desc,Наносит больше урона по руде.,Deal more damages to ores.
+skill.skilldataset_25.name,Больше здоровья,More Health
+skill.skilldataset_25.desc,Каждый забег начинается с большим запасом здоровья.,Start each journey with more health.
+skill.skilldataset_26.name,Глубокие карманы,Deeper Pockets
+skill.skilldataset_26.desc,Враги роняют больше монет.,Increase the number of coins enemies drop.
+skill.skilldataset_27.name,Золотые сундуки,Golden Chests
+skill.skilldataset_27.desc,Умножает награды из сундуков.,Multiply the rewards you receive from chests.
+skill.skilldataset_28.name,Мастер взлома,Master Lockpick
+skill.skilldataset_28.desc,Взлом замков тратит меньше здоровья.,Reduce the health lost while lockpicking.
+skill.skilldataset_29.name,Монеты в коридорах,Corridor Coins
+skill.skilldataset_29.desc,В коридорах могут появляться монеты.,Coins will have a chance to spawn in corridors.
+skill.skilldataset_30.name,Шанс монет в коридорах,Corridor Coin Chance
+skill.skilldataset_30.desc,Монеты в коридорах появляются чаще.,Increase the rate of coins in corridors.
+skill.skilldataset_31.name,Ценность монет в коридорах,Corridor Coin Value
+skill.skilldataset_31.desc,Повышает базовую ценность монет в коридорах.,Increase the base value of corridor coins
+skill.skilldataset_32.name,Плоды в коридорах,Corridor Fruit
+skill.skilldataset_32.desc,Шанс появления целебных плодов в коридорах.,Chance to spawn health-restoring fruit in corridors.
+skill.skilldataset_33.name,Выносливость в пути,Travel Armor
+skill.skilldataset_33.desc,Ходьба тратит меньше здоровья.,Reduced damage taken when traveling.
+skill.skilldataset_33_copy.name,Выносливость в пути,Travel Armor
+skill.skilldataset_33_copy.desc,Ходьба тратит меньше здоровья.,Reduced damage taken when traveling.
+skill.skilldataset_34.name,Автоходьба,Auto Walk
+skill.skilldataset_35.name,Ценность кристаллов,Gem Value
+skill.skilldataset_36.name,Экономная добыча,Efficient Mining
+skill.skilldataset_36.desc,Добыча тратит меньше здоровья.,Lower the rate of health lost while mining.
+skill.skilldataset_37.name,Больше здоровья,More Health
+skill.skilldataset_37.desc,Каждый забег начинается с большим запасом здоровья.,Start each journey with more health.
+skill.skilldataset_38.name,Ценность кристаллов,Gem Value
+skill.skilldataset_38.desc,Повышает ценность всех кристаллов.,Increase the value of all gems.
+skill.skilldataset_38_copy.name,Ценность кристаллов,Gem Value
+skill.skilldataset_38_copy.desc,Повышает ценность всех кристаллов.,Increase the value of all gems.
+skill.skilldataset_39.name,Портал построен,Portal Built
+skill.skilldataset_39.desc,Каждый забег начинается с комнаты 5.,Start at room 5 at the start of every run.
+skill.skilldataset_40.name,Портал поглубже,Deeper Portal
+skill.skilldataset_40.desc,Каждый забег начинается с комнаты 10.,Start each run at room 10.
+skill.skilldataset_41.name,Ещё глубже,Even Deeper
+skill.skilldataset_41.desc,Каждый забег начинается с комнаты 15.,Start each run at room 15
+skill.skilldataset_42.name,Сбор монет наведением,Hover Corrider Coins
+skill.skilldataset_42.desc,Монеты в коридорах собираются наведением курсора.,Gain the ability to hover over corridor coins to gather them.
+skill.skilldataset_43.name,Скорость передвижения,Movement Speed
+skill.skilldataset_44.name,Спутник-кот,Cat Companion
+skill.skilldataset_44.desc,"Пассивно: x лазеров каждые x атак.\nАктивно: все атаки стреляют лазерами, x с.","Passive: Fire x lasers every x attacks.\nActive: All attacks fire lasers, x sec."
+skill.skilldataset_45.name,Урон кота,Cat Damage
+skill.skilldataset_45_copy.name,Длительность активного навыка,Active Duration
+skill.skilldataset_45_copy.desc,Длительность активного навыка кота.,Duration of cat's active skill.
+skill.skilldataset_46.name,Порог пассивки кота,Cat Passive Requirement
+skill.skilldataset_46.desc,Число атак для срабатывания пассивного эффекта.,Attacks needed to trigger passive.
+skill.skilldataset_47.name,Число лазеров кота,Cat Laser Num
+skill.skilldataset_47.desc,"Число лазеров, которые выпускает кот.",Number of lasers cat will shoot.
+skill.skilldataset_48.name,Спутник — летучая мышь,Bat Companion
+skill.skilldataset_48.desc,Пассивно: шанс целебных сфер при убийстве.\nАктивно: мгновенно создаёт целебные сферы.,Passive: Chance for healing orbs on kill.\nActive: Instantly spawn healing orbs.
+skill.skilldataset_48_copy.name,Атак до заряда летучей мыши,Bat Attack Charge Req
+skill.skilldataset_49.name,Лечение сферы,Orb Heal Amount
+skill.skilldataset_49.desc,Сила лечения каждой сферы.,Healing value of each orb.
+skill.skilldataset_50.name,Сферы при активации,Bat Active Spawn Num
+skill.skilldataset_50.desc,"Число сфер, создаваемых при активации.",Number of orbs spawned when activated.
+skill.skilldataset_51.name,Шанс сфер при убийстве,Orb Kill Spawn Chance
+skill.skilldataset_51.desc,Шанс появления сфер при убийстве.,Chance to spawn orbs on kill.
+skill.skilldataset_52.name,Берсерк,Berserk Unlocked
+skill.skilldataset_52.desc,Активно: повышает урон и скорость атаки на x с.,Active: Increase damage and attack speed for x seconds.
+skill.skilldataset_53.name,Урон Берсерка,Berserk Damage
+skill.skilldataset_53.desc,Бонус к урону во время действия.,Damage buff when active.
+skill.skilldataset_54.name,Скорость атаки Берсерка,Berserk Attack Speed
+skill.skilldataset_54.desc,Бонус к скорости атаки во время действия.,Attack speed buff when active.
+skill.skilldataset_55.name,Заряд Берсерка,Berserk Charge Req
+skill.skilldataset_55.desc,Число атак для перезарядки Берсерка.,Attacks required to recharge berserk.
+skill.skilldataset_56.name,Длительность Берсерка,Berserk Duration
+skill.skilldataset_56.desc,Длительность эффекта Берсерка.,Duration of berserk buff.
+skill.skilldataset_57.name,Автоходьба,Auto Walk
+skill.skilldataset_58.name,Автоатака,Auto Attack
+skill.skilldataset_59.name,Автосбор,Auto Pickup
+skill.skilldataset_59.desc,Автоматически собирает монеты и кристаллы в комнатах.,Auto pickup coins and crystal from rooms.
+skill.skilldataset_60.name,Кристаллы в руде,Mining Gem Number
+skill.skilldataset_60.desc,Добавляет ещё один кристалл в каждую руду.,Add another gem to every ore.
+skill.skilldataset_60_copy.name,Кристаллы в руде,Mining Gem Number
+skill.skilldataset_60_copy.desc,Добавляет ещё один кристалл в каждую руду.,Add another gem to every ore.
+skill.skilldataset_61.name,Выносливость при добыче,Mining Armor
+skill.skilldataset_61.desc,Добыча тратит меньше здоровья.,Reduced damage taken when mining
+skill.skilldataset_61_copy.name,Выносливость при добыче,Mining Armor
+skill.skilldataset_61_copy.desc,Добыча тратит меньше здоровья.,Reduced damage taken when mining
+skill.skilldataset_62.name,Карта,Map Unlocked
+skill.skilldataset_62.desc,Планируй маршрут и находи нужные комнаты.,Plan your route and find the rooms you need.
+skill.skilldataset_63.name,Мастер-ключ,Master Key
+skill.skilldataset_63.desc,Даёт один мастер-ключ для сундуков на каждый забег.,Gain one key to unlock chests per run.
+skill.skilldataset_64.name,Скорость атаки,Attack Speed
+skill.skilldataset_64_copy.name,Скорость атаки,Attack Speed
+skill.skilldataset_65.name,Врагов в комнате,Enemy Per Room
+skill.skilldataset_65_copy.name,Врагов в комнате,Enemy Per Room
+skill.skilldataset_66.name,Ценность монет в коридорах,Corridor Coin Value
+skill.skilldataset_66.desc,Повышает ценность монет в коридорах.,Increase the value of corridor coins.
+skill.skilldataset_67.name,Шанс нового слабого места,Weakness Respawn Chance
+skill.skilldataset_67.desc,"Шанс, что использованное слабое место появится снова.",A chance for the weakness target to respawn after consumed.
+skill.skilldataset_68.name,Автоатака по слабым местам,Auto Attack Weakness Exploit
+skill.skilldataset_69.name,Недоступно в демо,Demo Locked
+skill.skilldataset_69_copy.name,Недоступно в демо,Demo Locked
+skill.skilldataset_69_copy_copy_1.name,Недоступно в демо (копия),Demo Locked (Copy)
+skill.skilldataset_69_copy_copy.name,Недоступно в демо,Demo Locked
+skill.skilldataset_70.name,Заряд кота,Cat Charge Req
+skill.skilldataset_70.desc,Число атак для заряда активного навыка.,Attacks needed to charge active skill.
+"# Gems, dice and companions"
+enum.weapon_gem.None,Пустое гнездо,Empty socket
+enum.weapon_gem.Ruby,Рубин,Ruby
+enum.weapon_gem.Topaz,Топаз,Topaz
+enum.weapon_gem.Amethyst,Аметист,Amethyst
+enum.weapon_gem.Diamond,Алмаз,Diamond
+enum.weapon_gem.Bloodstone,Гелиотроп,Bloodstone
+enum.weapon_gem.Garnet,Гранат,Garnet
+enum.gem_rarity.Common,Обычный,Common
+enum.gem_rarity.Rare,Редкий,Rare
+enum.gem_rarity.Epic,Эпический,Epic
+enum.gem_rarity.Legendary,Легендарный,Legendary
+enum.gem_rarity.Mythic,Мифический,Mythic
+enum.gem_sort_mode.Name,Название,Name
+enum.gem_sort_mode.Rarity,Редкость,Rarity
+enum.gem_sort_mode.Energy,Энергия,Energy
+enum.gem_sort_mode.Quantity,Количество,Quantity
+gem.name,{0} {1},{0} {1}
+gem.find_hint,Самоцветы выпадают из элитных врагов и сундуков.,Find gems on elite enemies and in chests.
+gem.ruby.desc,+{0:0.#}% к урону меча.,+{0:0.#}% sword damage.
+gem.ruby.epic,Убийства мечом передают {0:0}% избыточного урона ближайшему врагу.,Sword kills pass {0:0}% of their leftover damage to the nearest enemy.
+gem.topaz.desc,"+{0:0.#}% урона по врагам, у которых {1:0}% здоровья или больше.",+{0:0.#}% damage against enemies at {1:0}% health or higher.
+gem.topaz.epic,"Враги, убитые одним ударом меча, роняют +{0:0}% монет.",Enemies killed in a single sword hit drop +{0:0}% coins.
+gem.amethyst.desc,"+{0:0.#}% урона по врагам, у которых меньше {1:0}% здоровья.",+{0:0.#}% damage below {1:0}% enemy health.
+gem.amethyst.epic,Такие удары также заставляют врага получать +{0:0}% урона из всех источников в течение {1:0} с.,These hits also make the enemy take +{0:0}% damage from all sources for {1:0}s.
+gem.diamond.desc,Каждый {0}-й удар мечом наносит {1:0.##}x урона.,Every {0} sword hits deal {1:0.##}x damage.
+gem.diamond.epic,Усиленные удары возвращают {0:0}% потраченного здоровья.,Empowered hits refund {0:0}% of their health cost.
+gem.bloodstone.desc,Убийство мечом восстанавливает {0:0.##}% макс. здоровья.,Sword kills restore {0:0.##}% max health.
+gem.bloodstone.epic,"Урон меча растёт по мере потери здоровья, до +{0:0}%.","Sword damage rises as health falls, up to +{0:0}%."
+gem.garnet.desc,"Враги, убитые мечом, взрываются, нанося {0:0.#}% урона в радиусе {1:0} м.",Sword kills explode for {0:0.#}% damage within {1:0}m.
+gem.garnet.epic,Каждый 5-й удар мечом также вызывает взрыв на 25% урона.,Every 5 sword hits also explode for 25% damage.
+gem.error.select_owned,"Выбери самоцвет, который у тебя есть.",Select an owned gem.
+gem.error.max_rarity,У этого самоцвета уже максимальная редкость.,This gem is at the highest rarity.
+gem.error.combine_requires,Нужны 3 невставленных самоцвета одного типа и редкости.,Requires 3 unequipped gems of the same type and rarity.
+gem.error.choose_socket,Выбери гнездо.,Choose a socket.
+gem.error.unknown,Неизвестный самоцвет.,Unknown gem.
+gem.error.already_socketed,Самоцвет этого типа уже вставлен.,That gem type is already socketed.
+gem.error.insufficient_energy,Не хватает энергии. Извлеки самоцвет или улучши меч.,Not enough energy. Remove a gem or upgrade your sword.
+gem.error.valid_socket,Выбери подходящее гнездо.,Choose a valid socket.
+gem.error.empty_socket,Это гнездо пустое.,That socket is empty.
+gem.error.not_owned,Сначала найди этот самоцвет в добыче элиты или в сундуках.,Find this gem in elite loot or chests first.
+gem.error.choose_gem,Выбери самоцвет.,Choose a gem.
+gem.error.moved,Самоцвет перемещён. Перетащи его снова.,That gem has moved. Drag it again.
+gem.error.no_copy,Свободных копий не осталось.,No unequipped copy remains.
+gem.empty_socket,Пустое гнездо,Empty socket
+ui.gem.sword_upgrades,Улучшения меча,Sword upgrades
+ui.gem.socket_gems,Самоцветы для гнёзд,Socket gems
+ui.gem.drop_hint,"Перетащи в гнездо, чтобы вставить или заменить. Верни в инвентарь, чтобы снять.",Drop onto a socket to equip or swap. Drop back into the inventory to remove.
+ui.gem.sort_descending_name,Я-А,Z-A
+ui.gem.sort_ascending_name,А-Я,A-Z
+ui.gem.sort_high,Сначала высокие,High first
+ui.gem.sort_low,Сначала низкие,Low first
+ui.gem.collection,КОЛЛЕКЦИЯ САМОЦВЕТОВ,GEM COLLECTION
+ui.gem.maximum_rarity,Высшая редкость.,Highest rarity.
+ui.gem.find_hint,Самоцветы выпадают из элитных врагов и сундуков.,Find gems on elite enemies or in chests.
+ui.gem.drag_combine_hint,"Перетащи самоцветы на меч. Верни сюда, чтобы снять. Три одинаковых самоцвета объединяются.",Drag gems onto the sword. Drag back here to remove. Three matching gems combine.
+ui.gem.choose_from_tray,Выбери самоцвет на панели.,Choose a gem from the tray.
+ui.gem.combine_preview,"Выбери самоцвет, чтобы увидеть итог объединения.",Select a gem to preview combining.
+ui.gem.maximum_rarity_reached,Достигнута высшая редкость.,Highest rarity reached.
+ui.gem.drag_hint,"Перетащи в гнездо, чтобы вставить. Верни на панель, чтобы снять.",Drag to a socket to equip. Drag back to the tray to remove.
+ui.gem.forge_hint,Выкуй следующий меч. Вставленные самоцветы сохранятся.,Forge the next sword. Equipped gems carry over.
+ui.gem.combined,Объединено: {0}.,Combined into {0}.
+ui.gem.energy,ЭНЕРГИЯ САМОЦВЕТОВ  {0} / {1},GEM ENERGY  {0} / {1}
+ui.gem.next_energy,Следующий меч: энергия {0},Next sword: {0} energy
+ui.gem.max_sword,Максимальный уровень меча,Maximum sword level
+ui.gem.sort,Сортировка: {0},Sort: {0}
+ui.gem.selected_title,{0}\nЭнергия: {1} / {2},{0}\n{1} / {2} energy
+ui.gem.unequipped_count,Не вставлено: {0}.,{0} unequipped.
+ui.gem.combine_rarity,Объедини 3 в {0}.,Combine 3 into {0}.
+ui.gem.in_socket,В гнезде {0}.,In socket {0}.
+ui.gem.ready_socket,Готов для гнезда {0}.,Ready for socket {0}.
+ui.gem.combine_details,Свободных копий: {0} / 3\nТот же тип и редкость\n\n{1}  >  {2}\n{3},{0} / 3 unequipped copies\nSame type and rarity\n\n{1}  >  {2}\n{3}
+ui.forge.masterwork,ШЕДЕВР,MASTERWORK
+ui.forge.all_unlocked,Все мечи открыты,Every sword unlocked
+ui.forge.refine,Усиль сборку вставленными самоцветами.,Refine your build with socketed gems.
+ui.forge.carry_over,Вставленные самоцветы сохраняются.,Socketed gems carry over.
+ui.forge.complete_stats,Меч полностью выкован.\n\nУрон меча: {0}x\nЭнергия самоцветов: {1},Your sword is fully forged.\n\n{0}x sword damage\n{1} gem energy
+ui.forge.upgrade_stats,УРОН МЕЧА  {0}x  >  {1}x\nЭНЕРГИЯ САМОЦВЕТОВ  {2}  >  {3},SWORD DAMAGE  {0}x  >  {1}x\nGEM ENERGY  {2}  >  {3}
+ui.forge.missing_both,Не хватает: {0:N0} <sprite name=coins> и {1:N0} <sprite name=ores>.,Missing {0:N0} <sprite name=coins> and {1:N0} <sprite name=ores>.
+ui.forge.missing_coins,Не хватает: {0:N0} <sprite name=coins>.,Missing {0:N0} <sprite name=coins>.
+ui.forge.missing_ore,Не хватает: {0:N0} <sprite name=ores>.,Missing {0:N0} <sprite name=ores>.
+ui.weapon_upgrade.card_locked,ЗАКРЫТО,LOCKED
+ui.weapon_upgrade.card_next,СЛЕДУЮЩИЙ,NEXT
+ui.enemy.elite_badge,ЭЛИТА\n{0:0.##}x цена атаки,ELITE\n{0:0.##}x attack cost
+ui.enemy.boss_fury_badge,"ЯРОСТЬ БОССА
+{0:0.##}x цена атаки","BOSS FURY
+{0:0.##}x attack cost"
+dice.effect.DamageMultiplier,УРН,DMG
+dice.effect.CoinMultiplier,МОН,COIN
+dice.effect.OreMultiplier,РУДА,ORE
+dice.effect.HealthMultiplier,ОЗ,HP
+dice.effect_multiplier,{0} x{1:0.##},{0} x{1:0.##}
+skill.chest_gemfinder.name,Самоцветы из сундуков,Chest Gemfinder
+skill.chest_gemfinder.desc,+5% к шансу выпадения самоцвета из сундука за уровень.,+5% chest gem drop chance per level.
+skill.elite_gemfinder.name,Самоцветы с элиты,Elite Gemfinder
+skill.elite_gemfinder.desc,+5% к шансу выпадения самоцвета с элиты за уровень.,+5% elite gem drop chance per level.
+skill.elite_hunter.name,Охотник на элиту,Elite Hunter
+skill.elite_hunter.desc,+3% к шансу появления элиты в каждом бою за уровень.,+3% chance of an elite in each combat per level.
+skill.squidcompanion.name,Спутник-кальмар,Squid Companion
+skill.squidcompanion.desc,"Пассивно: при каждом твоём ударе колет ближайшего врага на 40% твоего урона.\nАктивно: 8 быстрых уколов по нему, по 100% каждый.","Passive: stabs the nearest enemy for 40% of your damage on every hit.\nActive: 8 quick stabs on it, 100% each."
+skill.squidflurrycount.name,Удары шквала кальмара,Squid Flurry Strikes
+skill.squidflurrycount.desc,Шквал наносит на 2 удара больше за уровень.,The flurry strikes 2 more times per level.
+skill.squidflurrydamage.name,Урон шквала кальмара,Squid Flurry Damage
+skill.squidflurrydamage.desc,Каждый удар шквала наносит на 100% больше твоего урона за уровень.,Each flurry strike deals 100% more of your damage per level.
+skill.squidflurryspeed.name,Скорость шквала кальмара,Squid Flurry Speed
+skill.squidflurryspeed.desc,Шквал наносит на 2 удара в секунду больше за уровень.,The flurry strikes 2 more times per second per level.
+skill.squidrecharge.name,Перезарядка кальмара,Squid Recharge
+skill.squidrecharge.desc,Шквалу нужно на 1 атаку меньше для перезарядки за уровень.,The flurry needs 1 fewer attack to recharge per level.
+skill.squidstabdamage.name,Урон уколов кальмара,Squid Stab Damage
+skill.squidstabdamage.desc,Пассивные уколы наносят на 60% больше твоего урона за уровень.,Passive stabs deal 60% more of your damage per level.
+enum.player_stat_type.DungeonDiceUnlocked,Кости подземелья,Dungeon Dice Unlocked
+enum.player_stat_type.DiceNum,Число костей,Dice Num
+enum.player_stat_type.DiceLevel,Уровень костей,Dice Level
+enum.player_stat_type.DiceDamageMultiplier,Множитель урона костей,Dice Damage Multiplier
+enum.player_stat_type.DiceCoinMultiplier,Множитель монет костей,Dice Coin Multiplier
+enum.player_stat_type.DiceOreMultiplier,Множитель руды костей,Dice Ore Multiplier
+enum.player_stat_type.DiceHealthMultiplier,Множитель здоровья костей,Dice Health Multiplier
+enum.player_stat_type.GeckoUnlocked,Спутник-геккон,Gecko Unlocked
+enum.player_stat_type.GeckoLeapfrogBonusPercent,Порог заглатывания геккона,Gecko Snap Threshold
+enum.player_stat_type.GeckoSkillAttackCount,Длительность обжорства,Feeding Frenzy Duration
+enum.player_stat_type.GeckoDetonationMultiplier,Скорость языка геккона,Gecko Tongue Speed
+enum.player_stat_type.GeckoAttackChargeReq,Перезарядка геккона,Gecko Attack Charge Req
+enum.player_stat_type.SquidUnlocked,Спутник-кальмар,Squid Unlocked
+enum.player_stat_type.SquidDamageMultiplier,Урон уколов кальмара,Squid Damage Multiplier
+enum.player_stat_type.SquidFlurryStrikeCount,Удары шквала кальмара,Squid Flurry Strike Count
+enum.player_stat_type.SquidFlurryDamageMultiplier,Урон шквала кальмара,Squid Flurry Damage Multiplier
+enum.player_stat_type.SquidFlurryStrikesPerSecond,Скорость шквала кальмара,Squid Flurry Strikes Per Second
+enum.player_stat_type.SquidAttackChargeReq,Перезарядка кальмара,Squid Attack Charge Req
+enum.player_stat_type.EliteSpawnChance,Шанс появления элиты,Elite Spawn Chance
+enum.player_stat_type.EliteGemDropChance,Шанс самоцвета с элиты,Elite Gem Drop Chance
+enum.player_stat_type.ChestGemDropChance,Шанс самоцвета из сундука,Chest Gem Drop Chance
+ui.gem.back_to_gems,< К самоцветам,< Back to gems
+ui.gem.combine_button,Объединить 3,Combine 3 gems
+ui.gem.remove,Снять,Remove
+ui.gem.equip_button,Вставить самоцвет,Equip gem
+ui.forge.upgrade_button,Улучшить меч,Upgrade sword
+ui.forge.next_commission,СЛЕДУЮЩИЙ ЗАКАЗ,NEXT COMMISSION
+ui.forge.weapon_rack,ОРУЖЕЙНАЯ СТОЙКА,THE WEAPON RACK
+room.elite.name,Комната элиты,Elite Room
+# Shards and gem pulls
+loot.shards,Осколки +{0},+{0} shards
+hud.currency.shards,Осколки: {0:N0},{0:N0} shards
+gem.shard_hint,Собирай осколки с элитных врагов начиная с Кладбища и трать их на призыв самоцветов.,Collect shards from Graveyard elites and spend them to pull gems.
+gem.pull.locked,Призыв самоцветов открывается на Кладбище.,Gem pulls unlock in the Graveyard.
+gem.pull.locked_short,Откроется на Кладбище,Unlocks in Graveyard
+gem.pull.unavailable,Призыв самоцветов недоступен.,Gem pulls are unavailable.
+gem.pull.missing,Нужно {0} <sprite name=shards>.,Requires {0} <sprite name=shards>.
+gem.pull.not_owned,Сначала получи этот самоцвет призывом.,Pull this gem first.
+gem.pull.result,Получено: {0},Pulled {0}
+gem.pull.balance,<sprite name=shards> {0:N0},<sprite name=shards> {0:N0}
+gem.pull.button,Призыв - {0} <sprite name=shards>,Pull gem - {0} <sprite name=shards>
+gem.pull.odds,Обычный {0:0.#}% / Редкий {1:0.#}% / Эпический {2:0.#}%,Common {0:0.#}% / Rare {1:0.#}% / Epic {2:0.#}%
+gem.pull.button_many,Призыв x{0} - {1} <sprite name=shards>,Pull x{0} - {1} <sprite name=shards>
+gem.pull.button_max,Макс. x{0} - {1} <sprite name=shards>,Max x{0} - {1} <sprite name=shards>
+gem.pull.button_max_none,Макс.,Max
+gem.pull.again,Ещё - {0} <sprite name=shards>,Again - {0} <sprite name=shards>
+gem.pull.claim,Забрать,Claim
+gem.pull.claim_all,Забрать все,Claim all
+gem.pull.crack_hint,"Кликни, чтобы расколоть!",Click to crack!
+gem.pull.skip_hint,ПКМ — пропустить,Right-click to skip
+gem.pull.new,NEW,NEW
+gem.pull.combine_ready,Можно объединить!,Ready to combine!
+gem.pull.collection,Коллекция {0}/{1},Collection {0}/{1}
+gem.sockets.unlock_void,Пустота открывает гнёзда и энергию самоцветов.,Void unlocks gem sockets and energy.
+gem.sockets.count,Гнёзда: {0},Sockets: {0}
+gem.sockets.upgrade,Гнёзда: {0} > {1},Sockets: {0} > {1}
+gem.error.locked_socket,"Улучши меч, чтобы открыть это гнездо.",Upgrade your sword to unlock this socket.
+gem.error.mythic_sword,{0} открывает объединение в {1}.,{0} unlocks combining into {1}.
+# Reawakening
+ui.reawaken.title,Сердце Скверны рассыпается,The Blight's heart shatters
+ui.reawaken.body,"Сердце Мороза раскалывается, и Скверна отступает. Ты снова пробуждаешься у корня древа.",The Frost's heart breaks and the Blight lets go. You wake again at the root of the tree.
+ui.reawaken.kept,Сохраняется,Kept
+ui.reawaken.resets,Сбрасывается,Resets
+ui.reawaken.gained,Получено,Gained
+ui.reawaken.button,Возродиться,Reawaken
+ui.reawaken.kept.sword,Меч: {0},Sword: {0}
+ui.reawaken.kept.gems,Все самоцветы и гнёзда,Every gem and socket
+ui.reawaken.kept.shards,Осколки: {0},{0} shards
+ui.reawaken.kept.pulls,Призыв самоцветов,Gem pulls
+ui.reawaken.resets.upgrades,Все улучшения,Every upgrade
+ui.reawaken.resets.currency,Монеты и руда,Coins and ore
+ui.reawaken.resets.progress,Прогресс биомов,Biome progress
+ui.reawaken.resets.forest,Возврат в Лес,Back to the Forest
+ui.reawaken.gained.damage,Урон {0},{0} damage
+ui.reawaken.gained.health,Здоровье {0},{0} health
+ui.reawaken.gained.coins,Монеты {0},{0} coins
+ui.reawaken.gained.ore,Руда {0},{0} ore
+ui.reawaken.gained.shards,Осколки {0},{0} shards
+ui.reawaken.gained.speed,Скорость передвижения {0},{0} movement speed
+ui.reawaken.gained.echo,Каждый повторно побеждённый босс оставляет Отголосок.,Each boss you defeat again leaves an Echo.
+hud.reawakened.badge,{0} УРН · {1} ОЗ · {2} МОН,{0} DMG · {1} HP · {2} COINS
+skill.locked.reawakening,Нужно Возрождение.,Reawaken to unlock.
+# Echoes
+ui.echo.forest,Отголосок Леса,Echo of the Forest
+ui.echo.forest.reward,Монеты ×1.5,Coins ×1.5
+ui.echo.lava,Отголосок Лавы,Echo of the Lava
+ui.echo.lava.reward,Урон ×1.5,Damage ×1.5
+ui.echo.ossuary,Отголосок Кладбища,Echo of the Graveyard
+ui.echo.ossuary.reward,Макс. здоровье ×1.5,Max health ×1.5
+ui.echo.rime,Отголосок Мороза,Echo of the Frost
+ui.echo.rime.reward,Возрождённые земли открыты,The Reawakened lands are revealed
+# Bargain events
+event.bloodaltar.title,Алтарь крови,Blood Altar
+event.bloodaltar.description,Алтарь оживает при твоём приближении.,The altar stirs at your approach.
+event.sealedvault.title,Запечатанное хранилище,Sealed Vault
+event.sealedvault.description,За печатью мерцает золото.,Gold glints behind the seal.
+event.corruptedfountain.title,Осквернённый фонтан,Corrupted Fountain
+event.corruptedfountain.description,Вода обещает облегчение.,The water promises relief.
+event.bargain.accept,Принять сделку,Accept bargain
+event.bargain.leave,Уйти,Leave
+event.bargain.health_cost,Потратить {0:0} здоровья,Spend {0:0} health
+event.bargain.damage,+{0:0}% к урону оружия\nДо конца забега,+{0:0}% weapon damage\nUntil this run ends
+event.bargain.coins,Монеты: +{0:0},Gain {0:0} coins
+event.bargain.curse,+{0:0}% к цене атаки\nБоевых комнат: {1},+{0:0}% attack health cost\nNext {1} combat rooms
+event.bargain.curse_one,+{0:0}% к цене атаки\nНа следующую боевую комнату,+{0:0}% attack health cost\nNext combat room
+event.bargain.curse_none,Проклятие не задержится\nВода чиста,No lingering curse\nThe water runs clean
+event.bargain.heal,Восстановить {0:0} здоровья,Recover {0:0} health
+event.bargain.health,Здоровье: {0:0} / {1:0},Health: {0:0} / {1:0}
+event.bargain.unavailable,Сделка недоступна.,Bargain unavailable.
+event.bargain.full_health,Здоровье уже полное.,Your health is already full.
+event.bargain.too_costly,Нужно оставить хотя бы 1 ОЗ.,You must keep at least 1 health.
+event.bargain.eyebrow,СТРАННАЯ ВСТРЕЧА,A STRANGE ENCOUNTER
+event.bargain.give,ТЫ ОТДАЁШЬ,YOU GIVE
+event.bargain.receive,ТЫ ПОЛУЧАЕШЬ,YOU RECEIVE
+event.bargain.free_leave,Уйти можно бесплатно,Leaving costs nothing
+# Ossuary skills
+skill.ossuary_critdamageii.name,Критический урон,Crit Damage
+skill.ossuary_critdamageii.desc,+25% к критическому урону за уровень.,+25% critical damage per level.
+skill.ossuary_damageiii.name,Костяной ритм,Bone Rhythm
+skill.ossuary_damageiii.desc,Каждый третий удар наносит +1350 базового урона за уровень.,Every third strike deals +1350 base damage per level.
+skill.ossuary_critchance.name,Шанс крита,Crit Chance
+skill.ossuary_critchance.desc,+5% к шансу крита за уровень.,+5% critical chance per level.
+skill.ossuary_weakness.name,Урон по слабым местам,Weakness Efficiency
+skill.ossuary_weakness.desc,+50% к урону по слабым местам за уровень.,+50% weak-point damage per level.
+skill.ossuary_lightningdamage.name,Урон молнии,Lightning Damage
+skill.ossuary_lightningdamage.desc,+30% к урону цепной молнии за уровень.,+30% chain lightning damage per level.
+skill.ossuary_lightningtargets.name,Цели молнии,Lightning Num
+skill.ossuary_lightningtargets.desc,Цепная молния поражает на 2 цели больше за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.ossuary_attackspeed.name,Скорость атаки,Attack Speed
+skill.ossuary_attackspeed.desc,+20% к скорости атаки за уровень.,+20% attack speed per level.
+skill.ossuary_gecko.name,Спутник-геккон,Gecko Companion
+skill.ossuary_gecko.desc,"Целиком глотает врагов, у которых меньше 20% здоровья. В обжорстве — всех ниже половины.",Swallows enemies under 20% health whole. During Feeding Frenzy it eats anything under half health.
+skill.ossuary_geckoleapfrog.name,Порог заглатывания,Snap Threshold
+skill.ossuary_geckoleapfrog.desc,Порог заглатывания геккона: +4% здоровья за уровень.,Gecko can swallow enemies with 4% more health left per level.
+skill.ossuary_geckorush.name,Длительность обжорства,Frenzy Duration
+skill.ossuary_geckorush.desc,Обжорство длится на 1.5 сек. дольше за уровень.,Feeding Frenzy lasts 1.5 seconds longer per level.
+skill.ossuary_geckodetonation.name,Скорость языка,Tongue Speed
+skill.ossuary_geckodetonation.desc,Геккон выстреливает языком на 0.125 раза в секунду чаще за уровень.,Gecko's tongue snaps 0.125 more times per second per level.
+skill.ossuary_geckorecharge.name,Перезарядка геккона,Gecko Charge Req
+skill.ossuary_geckorecharge.desc,Обжорство перезаряжается на 1 атаку быстрее за уровень.,Feeding Frenzy requires 1 fewer attack to recharge per level.
+skill.ossuary_pockets.name,Глубокие карманы,Deeper Pockets
+skill.ossuary_pockets.desc,Враги роняют на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.ossuary_coiniii.name,Могильная награда,Grave Bounty
+skill.ossuary_coiniii.desc,Монеты с убитой элиты: +59000% к ценности за уровень.,Elite kills drop coins with +59000% coin value per level.
+skill.ossuary_chestvalue.name,Ценность сундуков,Chest Value
+skill.ossuary_chestvalue.desc,+150% к наградам из сундуков за уровень.,+150% chest rewards per level.
+skill.ossuary_masterkey.name,Мастер-ключ,Master Key
+skill.ossuary_masterkey.desc,+1 мастер-ключ в начале каждого забега за уровень.,Start each run with 1 additional master key per level.
+skill.shard_drops.name,Выпадение осколков,Shard Drops
+skill.shard_drops.desc,Каждый элитный враг роняет на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.shard_value.name,Ценность осколков,Shard Value
+skill.shard_value.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.ossuary_gemluck.name,Удача самоцветов,Gem Luck
+skill.ossuary_gemluck.desc,Каждый уровень: +2% к Редким и +1% к Эпическим при призыве (за счёт Обычных).,"Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.ossuary_attackarmorii.name,Выносливость в бою,Attack Armor
+skill.ossuary_attackarmorii.desc,Снижает расход здоровья на атаку на 15 за уровень.,Reduces attack health cost by 15 per level.
+skill.ossuary_attackarmoriii.name,Выносливость в бою,Attack Armor
+skill.ossuary_attackarmoriii.desc,Снижает расход здоровья на атаку на 15 за уровень.,Reduces attack health cost by 15 per level.
+skill.ossuary_healthiii.name,Второе дыхание,Second Wind
+skill.ossuary_healthiii.desc,Раз за забег при нуле здоровья — воскрешение с 1050 ОЗ за уровень.,"Once per run, when health runs out, revive with 1050 health per level."
+skill.ossuary_travelarmor.name,Выносливость в пути,Travel Armor
+skill.ossuary_travelarmor.desc,Снижает расход здоровья на перемещение на 6 за уровень.,Reduces travel health cost by 6 per level.
+skill.ossuary_miningarmor.name,Выносливость при добыче,Mining Armor
+skill.ossuary_miningarmor.desc,Снижает расход здоровья на добычу на 15 за уровень.,Reduces mining health cost by 15 per level.
+skill.ossuary_orecount.name,Кристаллы в руде,Mining Gem Number
+skill.ossuary_orecount.desc,В каждой залежи на 1 кристалл больше за уровень.,Mining deposits contain 1 additional ore gem per level.
+skill.ossuary_orevalue.name,Ценность руды,Ore Value
+skill.ossuary_orevalue.desc,+150% к ценности руды за уровень.,+150% ore value per level.
+skill.ossuary_miningiii.name,Линия разлома,Fault Line
+skill.ossuary_miningiii.desc,Удары по треснувшим кристаллам: +152 урона при добыче за уровень.,Strikes on cracked gems deal +152 mining damage per level.
+# Rime skills
+skill.rime_damageiv.name,Больше урона,Damage Up
+skill.rime_damageiv.desc,+1350 к базовому урону за уровень.,Adds 1350 base damage per level.
+skill.rime_critdamageiii.name,Критический урон,Crit Damage
+skill.rime_critdamageiii.desc,+50% к критическому урону за уровень.,+50% critical damage per level.
+skill.rime_damagevi.name,Ледяное лезвие,Frost Edge
+skill.rime_damagevi.desc,Критические удары наносят +4455 базового урона за уровень.,Critical hits deal +4455 base damage per level.
+skill.rime_critchanceii.name,Шанс крита,Crit Chance
+skill.rime_critchanceii.desc,+5% к шансу крита за уровень.,+5% critical chance per level.
+skill.rime_weaknessiii.name,Урон по слабым местам,Weakness Efficiency
+skill.rime_weaknessiii.desc,+75% к урону по слабым местам за уровень.,+75% weak-point damage per level.
+skill.rime_lightningchanceii.name,Шанс молнии,Lightning Chance
+skill.rime_lightningchanceii.desc,+10% к шансу цепной молнии за уровень.,+10% chain lightning chance per level.
+skill.rime_lightningdamageiii.name,Урон молнии,Lightning Damage
+skill.rime_lightningdamageiii.desc,+50% к урону цепной молнии за уровень.,+50% chain lightning damage per level.
+skill.rime_lightningnumiii.name,Цели молнии,Lightning Num
+skill.rime_lightningnumiii.desc,Цепная молния поражает на 2 цели больше за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.rime_attackspeedii.name,Скорость атаки,Attack Speed
+skill.rime_attackspeedii.desc,+25% к скорости атаки за уровень.,+25% attack speed per level.
+skill.rime_coiniv.name,Ценность монет,Coin Value
+skill.rime_coiniv.desc,+1500% к ценности монет за уровень.,+1500% coin value per level.
+skill.rime_pocketsiii.name,Глубокие карманы,Deeper Pockets
+skill.rime_pocketsiii.desc,Враги роняют на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.rime_coinvi.name,Ледяной клад,Frost Hoard
+skill.rime_coinvi.desc,Каждая монета с шансом 1 из 5 получает +12500% к ценности за уровень.,Each coin has a 1 in 5 chance to gain +12500% coin value per level.
+skill.rime_chestvalueii.name,Ценность сундуков,Chest Value
+skill.rime_chestvalueii.desc,+300% к наградам из сундуков за уровень.,+300% chest rewards per level.
+skill.rime_sharddropsii.name,Выпадение осколков,Shard Drops
+skill.rime_sharddropsii.desc,Каждый элитный враг роняет на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.rime_shardvalueii.name,Ценность осколков,Shard Value
+skill.rime_shardvalueii.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.rime_gemluck.name,Удача самоцветов,Gem Luck
+skill.rime_gemluck.desc,Каждый уровень: +2% к Редким и +1% к Эпическим при призыве (за счёт Обычных).,"Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.rime_elitehunterii.name,Охотник на элиту,Elite Hunter
+skill.rime_elitehunterii.desc,+2% к шансу элиты в каждом бою за уровень.,+2% chance of an elite in each combat per level.
+skill.rime_dice.name,Кости подземелья,Dungeon Dice
+skill.rime_dice.desc,"Кости перед каждой комнатой усиливают в ней урон, монеты, руду или здоровье.","Before every room, roll dice that boost damage, coins, ore or health for that room."
+skill.rime_dicecount.name,Доп. кость,Extra Die
+skill.rime_dicecount.desc,+1 кость перед каждой комнатой за уровень.,Roll 1 additional die before each room per level.
+skill.rime_dicemight.name,Кость мощи,Die of Might
+skill.rime_dicemight.desc,Каждое очко на кости урона даёт ещё +3% урона за уровень.,Each pip on a damage die adds 3% more damage per level.
+skill.rime_dicefortune.name,Кость удачи,Die of Fortune
+skill.rime_dicefortune.desc,Каждое очко на кости монет даёт ещё +3% к ценности монет за уровень.,Each pip on a coin die adds 3% more coin value per level.
+skill.rime_dicevigor.name,Кость живучести,Die of Vigor
+skill.rime_dicevigor.desc,Каждое очко на кости здоровья снижает расход здоровья ещё на 3% за уровень.,Each pip on a health die cuts health costs by 3% more per level.
+skill.rime_diceore.name,Кость руды,Die of Ore
+skill.rime_diceore.desc,Каждое очко на кости руды даёт ещё +4% к ценности руды за уровень.,Each pip on an ore die adds 4% more ore value per level.
+skill.rime_healthiv.name,Больше здоровья,More Health
+skill.rime_healthiv.desc,+2800 к начальному здоровью за уровень.,Adds 2800 starting health per level.
+skill.rime_attackarmoriii.name,Выносливость в бою,Attack Armor
+skill.rime_attackarmoriii.desc,Снижает расход здоровья на атаку на 55 за уровень.,Reduces attack health cost by 55 per level.
+skill.rime_attackarmorv.name,Выносливость в бою,Attack Armor
+skill.rime_attackarmorv.desc,Снижает расход здоровья на атаку на 180 за уровень.,Reduces attack health cost by 180 per level.
+skill.rime_healthvi.name,Панцирь инея,Hoarfrost Shell
+skill.rime_healthvi.desc,+4455 здоровья за уровень в начале забега и на каждой контрольной точке.,Gain 4455 extra health per level at the start of each run and at each checkpoint you pass.
+skill.rime_travelarmorii.name,Выносливость в пути,Travel Armor
+skill.rime_travelarmorii.desc,Снижает расход здоровья на перемещение на 30 за уровень.,Reduces travel health cost by 30 per level.
+skill.rime_miningarmoriii.name,Выносливость при добыче,Mining Armor
+skill.rime_miningarmoriii.desc,Снижает расход здоровья на добычу на 150 за уровень.,Reduces mining health cost by 150 per level.
+skill.rime_miningiv.name,Урон при добыче,Mining Damage
+skill.rime_miningiv.desc,+330 к урону при добыче за уровень.,Adds 330 mining damage per level.
+skill.rime_orecountiii.name,Кристаллы в руде,Mining Gem Number
+skill.rime_orecountiii.desc,В каждой залежи на 1 кристалл больше за уровень.,Mining deposits contain 1 additional ore gem per level.
+skill.rime_orevalueiii.name,Ценность руды,Ore Value
+skill.rime_orevalueiii.desc,+500% к ценности руды за уровень.,+500% ore value per level.
+skill.rime_miningvi.name,Мерная кирка,Steady Pick
+skill.rime_miningvi.desc,Каждый третий удар киркой: +1881 урона при добыче за уровень.,Every third mining strike deals +1881 mining damage per level.
+skill.rime_omenreader.name,Толкователь знамений,Omen Reader
+skill.rime_omenreader.desc,+2% к доле комнат событий на каждой карте за уровень.,+2% to the share of event rooms on each map per level.
+skill.rime_altarpact.name,Договор с алтарём,Altar Pact
+skill.rime_altarpact.desc,Каждый Алтарь крови даёт +10% урона до конца забега за уровень.,"Each Blood Altar grants 10% more damage for the run, per level."
+skill.rime_thickblood.name,Густая кровь,Thick Blood
+skill.rime_thickblood.desc,Алтари крови и Запечатанные хранилища берут на 15% меньше ОЗ за уровень.,Blood Altars and Sealed Vaults take 15% less health per level.
+skill.rime_vaultcracker.name,Взломщик хранилищ,Vault Cracker
+skill.rime_vaultcracker.desc,Запечатанные хранилища дают на 10 монет больше за уровень.,Sealed Vaults pay 10 more coin drops per level.
+skill.rime_cleansedspring.name,Очищенный источник,Cleansed Spring
+skill.rime_cleansedspring.desc,Проклятие Осквернённого фонтана длится на 1 бой меньше за уровень.,The Corrupted Fountain's curse lasts 1 fewer combat per level.
+# Roseglass Hollow skills (Reawakened)
+skill.rose_damagei.name,Больше урона,Damage Up
+skill.rose_damagei.desc,+12000 к базовому урону за уровень.,Adds 12000 base damage per level.
+skill.rose_critdamagei.name,Критический урон,Crit Damage
+skill.rose_critdamagei.desc,+100% к критическому урону за уровень.,+100% critical damage per level.
+skill.rose_damageiii.name,Растущие шипы,Rising Thorns
+skill.rose_damageiii.desc,"Каждый удар в комнате даёт заряд, до 5. При 5: +36850 базового урона за уровень.","Each strike in a room adds a stack, up to 5. At 5 stacks: +36850 base damage per level."
+skill.rose_critchance.name,Шанс крита,Crit Chance
+skill.rose_critchance.desc,+2.5% к шансу крита за уровень.,+2.5% critical chance per level.
+skill.rose_weakness.name,Урон по слабым местам,Weakness Efficiency
+skill.rose_weakness.desc,+75% к урону по слабым местам за уровень.,+75% weak-point damage per level.
+skill.rose_lightningdamage.name,Урон молнии,Lightning Damage
+skill.rose_lightningdamage.desc,+50% к урону цепной молнии за уровень.,+50% chain lightning damage per level.
+skill.rose_lightningnum.name,Цели молнии,Lightning Num
+skill.rose_lightningnum.desc,Цепная молния поражает на 2 цели больше за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.rose_attackspeed.name,Скорость атаки,Attack Speed
+skill.rose_attackspeed.desc,+25% к скорости атаки за уровень.,+25% attack speed per level.
+skill.rose_coini.name,Ценность монет,Coin Value
+skill.rose_coini.desc,+7000% к ценности монет за уровень.,+7000% coin value per level.
+skill.rose_pocketsi.name,Глубокие карманы,Deeper Pockets
+skill.rose_pocketsi.desc,Враги роняют на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.rose_coiniii.name,Десятина шипов,Thorn Tithe
+skill.rose_coiniii.desc,"Враги, убитые критом, роняют монеты с +348000% к ценности за уровень.",Critical killing blows drop coins with +348000% coin value per level.
+skill.rose_chestvalue.name,Ценность сундуков,Chest Value
+skill.rose_chestvalue.desc,+720% к наградам из сундуков за уровень.,+720% chest rewards per level.
+skill.rose_sharddrops.name,Выпадение осколков,Shard Drops
+skill.rose_sharddrops.desc,Каждый элитный враг роняет на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.rose_shardvalue.name,Ценность осколков,Shard Value
+skill.rose_shardvalue.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.rose_gemluck.name,Удача самоцветов,Gem Luck
+skill.rose_gemluck.desc,Каждый уровень: +2% к Редким и +1% к Эпическим при призыве (за счёт Обычных).,"Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.rose_elitehunter.name,Охотник на элиту,Elite Hunter
+skill.rose_elitehunter.desc,+1.5% к шансу элиты в каждом бою за уровень.,+1.5% chance of an elite in each combat per level.
+skill.rose_healthi.name,Больше здоровья,More Health
+skill.rose_healthi.desc,+13000 к начальному здоровью за уровень.,Adds 13000 starting health per level.
+skill.rose_attackarmori.name,Выносливость в бою,Attack Armor
+skill.rose_attackarmori.desc,Снижает расход здоровья на атаку на 427 за уровень.,Reduces attack health cost by 427 per level.
+skill.rose_attackarmorv.name,Выносливость в бою,Attack Armor
+skill.rose_attackarmorv.desc,Снижает расход здоровья на атаку на 560 за уровень.,Reduces attack health cost by 560 per level.
+skill.rose_healthiii.name,Цветение роз,Rose Bloom
+skill.rose_healthiii.desc,Каждое убийство восстанавливает 140 здоровья за уровень.,Each kill restores 140 health per level.
+skill.rose_travelarmor.name,Выносливость в пути,Travel Armor
+skill.rose_travelarmor.desc,Снижает расход здоровья на ходьбу на 85 за уровень.,Reduces travel health cost by 85 per level.
+skill.rose_miningarmor.name,Выносливость при добыче,Mining Armor
+skill.rose_miningarmor.desc,Снижает расход здоровья на добычу на 427 за уровень.,Reduces mining health cost by 427 per level.
+skill.rose_bossarmor.name,Выносливость против босса,Boss Armor
+skill.rose_bossarmor.desc,Снижает надбавку к цене ударов по боссу на 20% за уровень.,Removes 20% of the boss's extra strike cost per level.
+skill.rose_miningi.name,Урон при добыче,Mining Damage
+skill.rose_miningi.desc,+3000 к урону при добыче за уровень.,Adds 3000 mining damage per level.
+skill.rose_miningii.name,Урон при добыче,Mining Damage
+skill.rose_miningii.desc,+6000 к урону при добыче за уровень.,Adds 6000 mining damage per level.
+skill.rose_orecounti.name,Кристаллы в руде,Mining Gem Number
+skill.rose_orecounti.desc,В каждой залежи на 2 кристалла больше за уровень.,Mining deposits contain 2 additional ore gems per level.
+skill.rose_orevalueii.name,Богатая жила,Rich Vein
+skill.rose_orevalueii.desc,Добытый кристалл с шансом 1 к 4 получает +6000% к ценности руды за уровень.,Each mined gem has a 1 in 4 chance to gain +6000% ore value per level.
+skill.rose_siphon.name,Сифон,Siphon
+skill.rose_siphon.desc,Атака с шансом 10% возвращает потраченное здоровье.,Each attack has a 10% chance to restore the health it cost.
+skill.rose_siphonchance.name,Шанс сифона,Siphon Chance
+skill.rose_siphonchance.desc,+5% к шансу сифона за уровень.,+5% Siphon chance per level.
+skill.rose_siphondepth.name,Глубина сифона,Siphon Depth
+skill.rose_siphondepth.desc,Сифон возвращает на 25% больше потраченного здоровья за уровень.,Siphon restores 25% more of the attack's health cost per level.
+skill.rose_corridorfruit.name,Плоды в коридорах,Corridor Fruit
+skill.rose_corridorfruit.desc,В коридорах растут плоды: каждый лечит 2% макс. здоровья.,Fruit can grow in corridors. Eating one restores 2% of your max health.
+skill.rose_fruitchance.name,Шанс плодов,Fruit Chance
+skill.rose_fruitchance.desc,+5% к шансу плода в каждом месте коридора за уровень.,+5% chance of fruit at each corridor spot per level.
+skill.rose_fruitripeness.name,Спелость плодов,Fruit Ripeness
+skill.rose_fruitripeness.desc,Каждый плод в коридоре лечит на 1% макс. здоровья больше за уровень.,Each corridor fruit restores 1% more of your max health per level.
+skill.rose_batswarm.name,Стая летучих мышей,Bat Swarm
+skill.rose_batswarm.desc,"+2.5% к шансу, что враг выронит сферу летучей мыши, за уровень.","+2.5% chance a kill drops a Bat orb, per level."
+skill.rose_batecho.name,Эхо летучей мыши,Bat Echo
+skill.rose_batecho.desc,Сферы летучей мыши лечат на 5% больше за уровень.,Bat orbs heal 5% more per level.
+# Drowned Belfry skills (Reawakened)
+skill.belfry_damagei.name,Больше урона,Damage Up
+skill.belfry_damagei.desc,+110000 к базовому урону за уровень.,Adds 110000 base damage per level.
+skill.belfry_critdamagei.name,Критический урон,Crit Damage
+skill.belfry_critdamagei.desc,+175% к критическому урону за уровень.,+175% critical damage per level.
+skill.belfry_damageiii.name,Колокольный звон,Bell Peal
+skill.belfry_damageiii.desc,Удары с шансом 25% наносят +1320000 базового урона за уровень.,Strikes have a 25% chance to deal +1320000 base damage per level.
+skill.belfry_critchance.name,Шанс крита,Crit Chance
+skill.belfry_critchance.desc,+2.5% к шансу крита за уровень.,+2.5% critical chance per level.
+skill.belfry_weakness.name,Урон по слабым местам,Weakness Efficiency
+skill.belfry_weakness.desc,+100% к урону по слабым местам за уровень.,+100% weak-point damage per level.
+skill.belfry_lightningdamage.name,Урон молнии,Lightning Damage
+skill.belfry_lightningdamage.desc,+75% к урону цепной молнии за уровень.,+75% chain lightning damage per level.
+skill.belfry_lightningnum.name,Цели молнии,Lightning Num
+skill.belfry_lightningnum.desc,Цепная молния поражает на 2 цели больше за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.belfry_attackspeed.name,Скорость атаки,Attack Speed
+skill.belfry_attackspeed.desc,+25% к скорости атаки за уровень.,+25% attack speed per level.
+skill.belfry_coini.name,Ценность монет,Coin Value
+skill.belfry_coini.desc,+33000% к ценности монет за уровень.,+33000% coin value per level.
+skill.belfry_pocketsi.name,Глубокие карманы,Deeper Pockets
+skill.belfry_pocketsi.desc,С врагов выпадает на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.belfry_coiniii.name,Колокольная дань,Toll Bounty
+skill.belfry_coiniii.desc,Монеты с каждого третьего убитого: +171000% к ценности за уровень.,Every third kill drops coins with +171000% coin value per level.
+skill.belfry_chestvalue.name,Ценность сундуков,Chest Value
+skill.belfry_chestvalue.desc,+1700% к наградам из сундуков за уровень.,+1700% chest rewards per level.
+skill.belfry_sharddrops.name,Выпадение осколков,Shard Drops
+skill.belfry_sharddrops.desc,С каждой элиты выпадает на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.belfry_shardvalue.name,Ценность осколков,Shard Value
+skill.belfry_shardvalue.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.belfry_gemluck.name,Удача самоцветов,Gem Luck
+skill.belfry_gemluck.desc,"За уровень шансы призыва смещаются с Обычного: +2% Редкий, +1% Эпический.","Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.belfry_elitehunter.name,Охотник на элиту,Elite Hunter
+skill.belfry_elitehunter.desc,+1.5% к шансу элиты в каждом бою за уровень.,+1.5% chance of an elite in each combat per level.
+skill.belfry_healthi.name,Больше здоровья,More Health
+skill.belfry_healthi.desc,+61000 к начальному здоровью за уровень.,Adds 61000 starting health per level.
+skill.belfry_attackarmori.name,Выносливость в бою,Attack Armor
+skill.belfry_attackarmori.desc,Снижает расход здоровья на атаку на 3870 за уровень.,Reduces attack health cost by 3870 per level.
+skill.belfry_attackarmorv.name,Выносливость в бою,Attack Armor
+skill.belfry_attackarmorv.desc,Снижает расход здоровья на атаку на 8530 за уровень.,Reduces attack health cost by 8530 per level.
+skill.belfry_healthiii.name,Передышка прилива,Tidal Respite
+skill.belfry_healthiii.desc,"Зачистка комнаты даёт 26000 здоровья за уровень, даже сверх максимума.","Clearing a room grants 26000 health per level, even above max."
+skill.belfry_travelarmor.name,Выносливость в пути,Travel Armor
+skill.belfry_travelarmor.desc,Снижает расход здоровья на ходьбу на 400 за уровень.,Reduces travel health cost by 400 per level.
+skill.belfry_miningarmor.name,Выносливость при добыче,Mining Armor
+skill.belfry_miningarmor.desc,Снижает расход здоровья на добычу на 2000 за уровень.,Reduces mining health cost by 2000 per level.
+skill.belfry_bossarmor.name,Выносливость против босса,Boss Armor
+skill.belfry_bossarmor.desc,Снижает надбавку к цене ударов по боссу на 20% за уровень.,Removes 20% of the boss's extra strike cost per level.
+skill.belfry_miningi.name,Урон при добыче,Mining Damage
+skill.belfry_miningi.desc,+18000 к урону при добыче за уровень.,Adds 18000 mining damage per level.
+skill.belfry_miningii.name,Урон при добыче,Mining Damage
+skill.belfry_miningii.desc,+36000 к урону при добыче за уровень.,Adds 36000 mining damage per level.
+skill.belfry_orecounti.name,Кристаллы в руде,Mining Gem Number
+skill.belfry_orecounti.desc,В каждой залежи на 2 кристалла больше за уровень.,Mining deposits contain 2 additional ore gems per level.
+skill.belfry_orevalueii.name,Сердце камня,Heartstone
+skill.belfry_orevalueii.desc,Последний кристалл в каждой залежи: +94700% к ценности руды за уровень.,The last gem in each deposit gains +94700% ore value per level.
+skill.belfry_weakcombo.name,Комбо по слабым местам,Weakness Combo
+skill.belfry_weakcombo.desc,"Каждый удар подряд в слабое место одного врага: +25% к урону по нему, до 10 зарядов.","Each weak-point hit in a row on the same enemy adds 25% weak-point damage, up to 10 stacks."
+skill.belfry_combopower.name,Сила комбо,Combo Power
+skill.belfry_combopower.desc,Каждый заряд комбо даёт ещё +15% к урону по слабым местам за уровень.,Each Weakness Combo stack adds 15% more weak-point damage per level.
+skill.belfry_weakrespawn.name,Шанс нового слабого места,Weakness Respawn Chance
+skill.belfry_weakrespawn.desc,"+10% к шансу, что слабое место появится снова после удара, за уровень.","+10% chance a weak point reappears after you hit it, per level."
+skill.belfry_crystalcache.name,Тайник кристаллов,Crystal Cache
+skill.belfry_crystalcache.desc,Кристаллы из сундуков получают 25% множителя ценности руды за уровень.,Chest crystals gain 25% of your Ore Value multiplier per level.
+# Inkbound Archive skills (Reawakened)
+skill.ink_damagei.name,Больше урона,Damage Up
+skill.ink_damagei.desc,+990000 к базовому урону за уровень.,Adds 990000 base damage per level.
+skill.ink_critdamagei.name,Критический урон,Crit Damage
+skill.ink_critdamagei.desc,+325% к критическому урону за уровень.,+325% critical damage per level.
+skill.ink_damageiii.name,Чернильная ярость,Inked Fury
+skill.ink_damageiii.desc,"Пока активен Берсерк, удары наносят +3800000 базового урона за уровень.","While Berserk is active, strikes deal +3800000 base damage per level."
+skill.ink_critchance.name,Шанс крита,Crit Chance
+skill.ink_critchance.desc,+2.5% к шансу крита за уровень.,+2.5% critical chance per level.
+skill.ink_weakness.name,Урон по слабым местам,Weakness Efficiency
+skill.ink_weakness.desc,+150% к урону по слабым местам за уровень.,+150% weak-point damage per level.
+skill.ink_lightningdamage.name,Урон молнии,Lightning Damage
+skill.ink_lightningdamage.desc,+125% к урону цепной молнии за уровень.,+125% chain lightning damage per level.
+skill.ink_lightningnum.name,Цели молнии,Lightning Num
+skill.ink_lightningnum.desc,Цепная молния поражает на 2 цели больше за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.ink_attackspeed.name,Скорость атаки,Attack Speed
+skill.ink_attackspeed.desc,+25% к скорости атаки за уровень.,+25% attack speed per level.
+skill.ink_coini.name,Ценность монет,Coin Value
+skill.ink_coini.desc,+150000% к ценности монет за уровень.,+150000% coin value per level.
+skill.ink_pocketsi.name,Глубокие карманы,Deeper Pockets
+skill.ink_pocketsi.desc,С врагов выпадает на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.ink_coiniii.name,Чернильный поток,Ink Rush
+skill.ink_coiniii.desc,Убийства с разрывом до 1 с дают монеты с +268000% к ценности за уровень.,Kills within 1 second of the last drop coins with +268000% coin value per level.
+skill.ink_chestvalue.name,Ценность сундуков,Chest Value
+skill.ink_chestvalue.desc,+4000% к наградам из сундуков за уровень.,+4000% chest rewards per level.
+skill.ink_sharddrops.name,Выпадение осколков,Shard Drops
+skill.ink_sharddrops.desc,С каждой элиты выпадает на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.ink_shardvalue.name,Ценность осколков,Shard Value
+skill.ink_shardvalue.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.ink_gemluck.name,Удача самоцветов,Gem Luck
+skill.ink_gemluck.desc,"За уровень шансы призыва смещаются с Обычного: +2% Редкий, +1% Эпический.","Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.ink_elitehunter.name,Охотник на элиту,Elite Hunter
+skill.ink_elitehunter.desc,+1.5% к шансу элиты в каждом бою за уровень.,+1.5% chance of an elite in each combat per level.
+skill.ink_healthi.name,Больше здоровья,More Health
+skill.ink_healthi.desc,+290000 к начальному здоровью за уровень.,Adds 290000 starting health per level.
+skill.ink_attackarmori.name,Выносливость в бою,Attack Armor
+skill.ink_attackarmori.desc,Снижает расход здоровья на атаку на 9600 за уровень.,Reduces attack health cost by 9600 per level.
+skill.ink_attackarmorv.name,Выносливость в бою,Attack Armor
+skill.ink_attackarmorv.desc,Снижает расход здоровья на атаку на 53300 за уровень.,Reduces attack health cost by 53300 per level.
+skill.ink_healthiii.name,Узы стаи,Pack Bond
+skill.ink_healthiii.desc,+126900 к начальному здоровью за каждого спутника за уровень.,Adds 126900 starting health per companion per level.
+skill.ink_travelarmor.name,Выносливость в пути,Travel Armor
+skill.ink_travelarmor.desc,Снижает расход здоровья на ходьбу на 1950 за уровень.,Reduces travel health cost by 1950 per level.
+skill.ink_miningarmor.name,Выносливость при добыче,Mining Armor
+skill.ink_miningarmor.desc,Снижает расход здоровья при добыче на 9730 за уровень.,Reduces mining health cost by 9730 per level.
+skill.ink_bossarmor.name,Выносливость против босса,Boss Armor
+skill.ink_bossarmor.desc,Убирает 20% надбавки к цене ударов по боссу за уровень.,Removes 20% of the boss's extra strike cost per level.
+skill.ink_miningi.name,Урон при добыче,Mining Damage
+skill.ink_miningi.desc,Добавляет 110000 урона при добыче за уровень.,Adds 110000 mining damage per level.
+skill.ink_miningii.name,Урон при добыче,Mining Damage
+skill.ink_miningii.desc,Добавляет 220000 урона при добыче за уровень.,Adds 220000 mining damage per level.
+skill.ink_orecounti.name,Кристаллы в руде,Mining Gem Number
+skill.ink_orecounti.desc,В залежах на 2 рудных кристалла больше за уровень.,Mining deposits contain 2 additional ore gems per level.
+skill.ink_orevalueii.name,Самоцветная жила,Inlaid Vein
+skill.ink_orevalueii.desc,Каждый уровень: +3300% к ценности руды за каждый вставленный самоцвет.,+3300% ore value per socketed gem per level.
+skill.ink_dicemastery.name,Мастерство костей,Dice Mastery
+skill.ink_dicemastery.desc,"Кости крупнее на размер за уровень: D6 до D8, D12 и D20. С D8 потолок бонусов +300% (здоровье +250%).","Bigger dice, one size per level: D6 to D8, D12 and D20. From D8 the dice bonus caps rise to +300% (health +250%)."
+skill.ink_extradie.name,Доп. кость,Extra Die
+skill.ink_extradie.desc,Ещё 1 кость перед каждой комнатой за уровень.,Roll 1 additional die before each room per level.
+skill.ink_dieofmight.name,Кость мощи,Die of Might
+skill.ink_dieofmight.desc,Каждое очко на кости урона даёт ещё 3% урона за уровень.,Each pip on a damage die adds 3% more damage per level.
+skill.ink_dieoffortune.name,Кость удачи,Die of Fortune
+skill.ink_dieoffortune.desc,Каждое очко на кости монет даёт ещё 3% к ценности монет за уровень.,Each pip on a coin die adds 3% more coin value per level.
+skill.ink_dieofvigor.name,Кость живучести,Die of Vigor
+skill.ink_dieofvigor.desc,Каждое очко на кости здоровья снижает расход здоровья ещё на 3% за уровень.,Each pip on a health die cuts health costs by 3% more per level.
+skill.ink_catmastery.name,Мастерство кота,Cat Mastery
+skill.ink_catmastery.desc,Атаки кота наносят ещё 100% урона героя за уровень.,Cat attacks deal 100% more of your damage per level.
+skill.ink_squidmastery.name,Мастерство кальмара,Squid Mastery
+skill.ink_squidmastery.desc,Каждый удар шквала кальмара наносит ещё 200% урона героя за уровень.,Each Squid flurry strike deals 200% more of your damage per level.
+skill.ink_geckomastery.name,Мастерство геккона,Gecko Mastery
+skill.ink_geckomastery.desc,Язык геккона выстреливает на 0.5 раза в секунду чаще за уровень.,Gecko's tongue snaps 0.5 more times per second per level.
+skill.ink_berserkmastery.name,Мастерство Берсерка,Berserk Mastery
+skill.ink_berserkmastery.desc,Активный Берсерк даёт ещё 100% базового урона за уровень.,"Berserk adds 100% more base damage while active, per level."
+skill.ink_catpack.name,Кошачья стая,Cat Pack
+skill.ink_catpack.desc,Кот бьёт на 1 врага больше за уровень.,The Cat strikes 1 more enemy per level.
+skill.ink_feralfocus.name,Дикий фокус,Feral Focus
+skill.ink_feralfocus.desc,Активный навык кота длится на 1 секунду дольше за уровень.,The Cat's active skill lasts 1 more second per level.
+skill.ink_berserkendurance.name,Стойкость Берсерка,Berserk Endurance
+skill.ink_berserkendurance.desc,Берсерк длится на 1 секунду дольше за уровень.,Berserk lasts 1 more second per level.
+skill.ink_berserkfrenzy.name,Ярость Берсерка,Berserk Frenzy
+skill.ink_berserkfrenzy.desc,Активный Берсерк даёт ещё 10% скорости атаки за уровень.,"Berserk adds 10% more attack speed while active, per level."
+skill.ink_batrecharge.name,Заряд летучей мыши,Bat Recharge
+skill.ink_batrecharge.desc,Активный навык летучей мыши перезаряжается на 5 атак быстрее за уровень.,The Bat's active skill needs 5 fewer attacks to recharge per level.
+# Shard skills (Reawakened)
+skill.shard_damagei.name,Больше урона,Damage Up
+skill.shard_damagei.desc,Добавляет 8900000 базового урона за уровень.,Adds 8900000 base damage per level.
+skill.shard_critdamagei.name,Критический урон,Crit Damage
+skill.shard_critdamagei.desc,+600% к критическому урону за уровень.,+600% critical damage per level.
+skill.shard_damageiii.name,Охотник стаи,Pack Hunter
+skill.shard_damageiii.desc,Каждый уровень: +6675000 базового урона за каждого спутника.,Adds 6675000 base damage per companion per level.
+skill.shard_critchance.name,Шанс крита,Crit Chance
+skill.shard_critchance.desc,+2.5% к шансу крита за уровень.,+2.5% critical chance per level.
+skill.shard_weakness.name,Урон по слабым местам,Weakness Efficiency
+skill.shard_weakness.desc,+200% к урону по слабым местам за уровень.,+200% weak-point damage per level.
+skill.shard_lightningdamage.name,Урон молнии,Lightning Damage
+skill.shard_lightningdamage.desc,+175% к урону цепной молнии за уровень.,+175% chain lightning damage per level.
+skill.shard_lightningnum.name,Цели молнии,Lightning Num
+skill.shard_lightningnum.desc,Цепная молния поражает ещё 2 цели за уровень.,Chain lightning reaches 2 additional targets per level.
+skill.shard_attackspeed.name,Скорость атаки,Attack Speed
+skill.shard_attackspeed.desc,+25% к скорости атаки за уровень.,+25% attack speed per level.
+skill.shard_coini.name,Ценность монет,Coin Value
+skill.shard_coini.desc,+700000% к ценности монет за уровень.,+700000% coin value per level.
+skill.shard_pocketsi.name,Глубокие карманы,Deeper Pockets
+skill.shard_pocketsi.desc,Враги роняют на 1 монету больше за уровень.,Enemies drop 1 additional coin per level.
+skill.shard_coiniii.name,Призменная десятина,Prism Tithe
+skill.shard_coiniii.desc,Каждый уровень: +291700% к ценности монет за каждый вставленный самоцвет.,+291700% coin value per socketed gem per level.
+skill.shard_chestvalue.name,Ценность сундуков,Chest Value
+skill.shard_chestvalue.desc,+9400% к наградам из сундуков за уровень.,+9400% chest rewards per level.
+skill.shard_sharddrops.name,Выпадение осколков,Shard Drops
+skill.shard_sharddrops.desc,Каждый элитный враг роняет на 1 осколок больше за уровень.,Each elite drops 1 additional shard per level.
+skill.shard_shardvalue.name,Ценность осколков,Shard Value
+skill.shard_shardvalue.desc,Каждый осколок стоит на 1 больше за уровень.,Each shard is worth 1 more per level.
+skill.shard_gemluck.name,Удача самоцветов,Gem Luck
+skill.shard_gemluck.desc,"Каждый уровень смещает шансы призыва с Обычного: +2% Редкий, +1% Эпический.","Each level shifts gem pull odds from Common: +2% Rare, +1% Epic."
+skill.shard_elitehunter.name,Охотник на элиту,Elite Hunter
+skill.shard_elitehunter.desc,+1.5% к шансу элитного врага в каждом бою за уровень.,+1.5% chance of an elite in each combat per level.
+skill.shard_healthi.name,Больше здоровья,More Health
+skill.shard_healthi.desc,Добавляет 1400000 начального здоровья за уровень.,Adds 1400000 starting health per level.
+skill.shard_attackarmori.name,Выносливость в бою,Attack Armor
+skill.shard_attackarmori.desc,Снижает расход здоровья при атаке на 85300 за уровень.,Reduces attack health cost by 85300 per level.
+skill.shard_attackarmorv.name,Выносливость в бою,Attack Armor
+skill.shard_attackarmorv.desc,Снижает расход здоровья при атаке на 187000 за уровень.,Reduces attack health cost by 187000 per level.
+skill.shard_healthiii.name,Последний рубеж,Last Stand
+skill.shard_healthiii.desc,Раз за забег при 0 здоровья блокирует 2 следующие траты здоровья за уровень.,"Once per run, at 0 health, block the next 2 sources of damage per level."
+skill.shard_travelarmor.name,Выносливость в пути,Travel Armor
+skill.shard_travelarmor.desc,Снижает расход здоровья в пути на 16800 за уровень.,Reduces travel health cost by 16800 per level.
+skill.shard_bossarmor.name,Выносливость против босса,Boss Armor
+skill.shard_bossarmor.desc,Убирает 20% надбавки к цене ударов по боссу за уровень.,Removes 20% of the boss's extra strike cost per level.
+skill.shard_miningi.name,Урон при добыче,Mining Damage
+skill.shard_miningi.desc,Добавляет 670000 урона при добыче за уровень.,Adds 670000 mining damage per level.
+skill.shard_overcrit.name,Сверхкрит,Overcrit
+skill.shard_overcrit.desc,Критические удары с шансом 10% за уровень умножаются на 1.5 ещё раз.,Critical hits have a 10% chance per level to deal 1.5 times damage again.
+skill.shard_resonantedge.name,Резонирующий клинок,Resonant Edge
+skill.shard_resonantedge.desc,Вставленные самоцветы сильнее на 10% за уровень.,Socketed gems are 10% more powerful per level.
+skill.shard_sparecharge.name,Запасной заряд,Spare Charge
+skill.shard_sparecharge.desc,Меч получает ещё 1 ед. энергии самоцветов за уровень.,Your sword has 1 more gem energy per level.
+skill.shard_shardbargain.name,Экономия осколков,Shard Bargain
+skill.shard_shardbargain.desc,Призыв самоцвета стоит на 10% меньше осколков за уровень.,Gem pulls cost 10% fewer shards per level.
+skill.shard_shatter.name,Дробление,Shatter
+skill.shard_shatter.desc,Убитый враг дробится: 3 ближайших теряют 8% его макс. здоровья за уровень.,A slain enemy shatters: the 3 nearest take 8% of its max health per level.
+skill.shard_healthiv.name,Больше здоровья,More Health
+skill.shard_healthiv.desc,Добавляет 3500000 начального здоровья за уровень.,Adds 3500000 starting health per level.
+ui.ceremony.biome_tag,Новые земли,Now entering
+ui.ceremony.boss_guardian,Страж: {0},Guardian of the {0}
+boss.ossuary,Первый Погребённый,First Interred
+boss.roseglass,Страж Цветения,Bloomwarden
+boss.belfry,Певчий Похоронного Звона,Knell Cantor
+boss.inkbound,Запятнанный Кодекс,Blotted Codex
+ui.biome_clear.title,Область очищена!,Biome Cleared!
+ui.biome_clear.next,Следующая область,Next biome
+ui.biome_clear.continue,Далее,Continue
+ui.ending.title,"Скверна повержена, герой!","You've defeated the blight, hero!"
+ui.ending.peace,Наконец мир снова может жить спокойно.,The world can finally live in peace again.
+ui.ending.thanks,"Спасибо, что играли в нашу игру.",Thank you for playing our game.
+# Unlock reveals (Docs/Art/Unlocks/README.md)
+ui.unlock.title,ОТКРЫТО!,UNLOCKED!
+ui.unlock.ticker,UNLOCKED,UNLOCKED
+ui.unlock.break_hint,"Нажми, чтобы разбить замок!",Click to break the lock!
+ui.unlock.to_forge,В кузницу!,To the forge!
+ui.unlock.later,Позже,Later
+ui.unlock.got_it,Понятно,Got it
+ui.unlock.next,Далее,Next
+ui.unlock.skip,Пропустить,Skip
+ui.unlock.weapon_gems.name,Самоцветы оружия,Weapon Gems
+ui.unlock.weapon_gems.line1,Вставляй самоцветы в меч.,Socket gems into your sword.
+ui.unlock.weapon_gems.line2,Элитные враги роняют осколки. Трать их в кузнице на призыв самоцветов.,Elites drop shards. Spend them at the forge to pull gems.
+ui.unlock.weapon_gems.line3,В кузнице ждут осколки для первого призыва.,The forge has shards waiting for your first pull.
+ui.unlock.echoes.name,Отголоски боссов,Boss Echoes
+ui.unlock.echoes.line1,Победи каждого босса снова и получи его Отголосок.,Defeat each boss again to claim its Echo.
+ui.unlock.echoes.line2,Лес: монеты x1.5. Лава: урон x1.5. Кладбище: здоровье x1.5.,Forest: coins x1.5. Lava: damage x1.5. Graveyard: health x1.5.
+ui.unlock.echoes.line3,Отголосок Мороза открывает Возрождённые земли.,The Frost's Echo opens the Reawakened lands.
+ui.unlock.tour.tab.title,Самоцветы здесь,Gems live here
+ui.unlock.tour.tab.body,Открой вкладку самоцветов.,Open the gem tab.
+ui.unlock.tour.gift.title,Подарок от кузницы,A gift from the forge
+ui.unlock.tour.gift.body,Осколки для начала: {0}. Ещё их роняют элитные враги.,{0} shards to start you off. Elites drop more.
+ui.unlock.tour.pull.title,Первый призыв,Your first pull
+ui.unlock.tour.pull.body,"Потрать осколки ({0}), чтобы вскрыть самоцвет.",Spend {0} shards to crack open a gem.
+ui.unlock.tour.drag.body,Перетащи его в гнездо меча.,Drag it onto your sword's socket.
+ui.unlock.tour.socket.title,Вставлено!,Socketed!
+ui.unlock.tour.socket.body,{0},{0}
+ui.unlock.tour.nosocket.title,Гнезда пока нет,No socket yet
+ui.unlock.tour.nosocket.body,"Выкуй Пустоту, чтобы открыть первое гнездо.",Forge the Void to open your first socket.
+ui.unlock.tour.shards.title,Осколки,Shards
+ui.unlock.tour.shards.body,"Элитные враги роняют осколки. Потрать здесь {0}, чтобы вскрыть случайный самоцвет.",Elites drop shards. Spend {0} here to crack open a random gem.
+ui.unlock.tour.tray.title,Твои самоцветы,Your gems
+ui.unlock.tour.tray.body,Сюда попадают все призванные самоцветы. Три одинаковых объединяются в более сильный.,Every gem you pull lands here. Three alike combine into a stronger gem.
+ui.unlock.pull.title,Пора призывать!,Time to pull!
+ui.unlock.pull.body,Осколков хватает. Призови самоцвет и вскрой его.,You have the shards. Pull a gem and crack it open.
+ui.unlock.pull.tab,Открой вкладку самоцветов.,Open the gem tab.
+ui.unlock.drag.title,Вставь его,Socket it
+ui.unlock.drag.body,"Перетащи новый самоцвет в гнездо. Он поменяется местами с тем, что там стоит.",Drag your new gem onto a socket. It swaps with whatever is there.
+ui.unlock.first_socket.title,Первое гнездо,Your first socket
+ui.unlock.first_socket.body,Теперь в меч можно вставить самоцвет. Перетащи его в гнездо.,Your sword can hold a gem now. Drag one onto the socket.
+ui.unlock.combine.title,Три одинаковых,Three alike
+ui.unlock.combine.body,"Объедини их в один, более сильный самоцвет.",Combine them into one stronger gem.
+ui.unlock.tip.shards.title,Осколки!,Shards!
+ui.unlock.tip.shards.line,Трать их в кузнице на призыв новых самоцветов.,Spend them at the forge to pull new gems.
+ui.unlock.tip.skill.line,"Жми {0}, когда навык заряжен, или включи переключатель «Авто».","Press {0} when it's charged, or flip its latch for Auto."
+ui.unlock.tip.berserk.title,Берсерк,Berserk
+ui.unlock.tip.cat.title,Кот,Cat
+ui.unlock.tip.bat.title,Летучая мышь,Bat
+ui.unlock.tip.gecko.title,Геккон,Gecko
+ui.unlock.tip.squid.title,Кальмар,Squid
+ui.unlock.tip.squid.line,Колет ближайшего врага при каждом твоём ударе. Жми {0} для шквала или включи «Авто».,"Stabs the nearest enemy each time you hit. Press {0} for a flurry, or flip its latch for Auto."
+ui.unlock.tip.master_key.title,Мастер-ключ,Master Key
+ui.unlock.tip.master_key.line,Открывает один сундук без взлома. Ключей на забег: {0}.,Opens one chest with no lockpicking. You carry {0} each run.
+ui.unlock.tip.map.title,Карта,Map
+ui.unlock.tip.map.line,"Жми {0}, чтобы проложить маршрут.",Press {0} to plan your route.
+ui.unlock.tip.dice.title,Кости подземелья,Dungeon Dice
+ui.unlock.tip.dice.line,"Бросаются перед каждой комнатой. Каждая кость усиливает урон, монеты, руду или здоровье в ней.","Rolled before every room. Each die boosts damage, coins, ore or health for that room."
+ui.unlock.tip.fruit.title,Плоды коридоров,Corridor Fruit
+ui.unlock.tip.fruit.line,"Жми на плоды в коридорах, чтобы лечиться.",Click fruit in the corridors to heal.
+ui.unlock.tip.event_rooms.title,Комнаты событий,Event Rooms
+ui.unlock.tip.event_rooms.line,На карте теперь могут появляться комнаты событий.,Event rooms can now appear on your map.
+ui.unlock.tip.sword.title,Новый меч готов,New sword ready
+ui.unlock.tip.sword.line,Денег хватает. Загляни в кузницу.,You can afford it. Head to the forge.
+ui.unlock.spare.title,Дубликат!,A spare!
+ui.unlock.spare.body,В меч входит по одному самоцвету каждого типа. Храни дубликаты: три одинаковых объединяются в более сильный.,A sword holds one gem of each type. Keep spares: three alike combine into a stronger gem.
+# Reliquary (Docs/Biomes/Reliquary-Design.md)
+relic.whetstone.name,Оселок,Whetstone
+relic.whetstone.rule,Первые удары в каждой комнате всегда критические: {0}.,The first {0} hits in every room are critical hits.
+relic.forked_nail.name,Двузубый гвоздь,Forked Nail
+relic.forked_nail.rule,Первые удары в каждой комнате всегда вызывают цепную молнию: {0}.,Your first {0} hits in every room always set off chain lightning.
+relic.misericord.name,Мизерикордия,Misericord
+relic.misericord.rule,"Удар меча, оставивший босса ниже {0}% здоровья, добивает его.",Sword hits that leave a boss under {0}% health finish it.
+relic.eager_spur.name,Рьяная шпора,Eager Spur
+relic.eager_spur.rule,Первые {0} сек. каждого боя ты атакуешь вдвое быстрее.,"For the first {0} seconds of every fight, you attack twice as fast."
+relic.beggars_bowl.name,Чаша нищего,Beggar's Bowl
+relic.beggars_bowl.rule,Последний враг в каждой комнате даёт {0}× монет. Кроме боссов.,The last enemy in every room pays {0}× its coins. Not bosses.
+relic.widows_veil.name,Вдовья вуаль,Widow's Veil
+relic.widows_veil.rule,"Пока здоровье ниже 25%, убийства дают на {0}% больше монет. Кроме боссов.","While below 25% health, kills pay {0}% more coins. Not bosses."
+relic.two_headed_coin.name,Двуглавая монета,Two-Headed Coin
+relic.two_headed_coin.rule,Сундуки с шансом {0}% выдают награду дважды.,Chests have a {0}% chance to pay out twice.
+relic.prospectors_tooth.name,Зуб старателя,Prospector's Tooth
+relic.prospectors_tooth.rule,"Первый кристалл, разбитый в каждой комнате добычи, даёт {0}× руды.",The first gem you break in every mining room pays {0}× ore.
+relic.ash_urn.name,Урна с пеплом,Ash Urn
+relic.ash_urn.rule,Убийство элитного врага восстанавливает {0}% здоровья.,Killing an elite restores {0}% of your health.
+relic.votive_stub.name,Обетный огарок,Votive Stub
+relic.votive_stub.rule,Достижение контрольной точки восстанавливает {0}% здоровья.,Reaching a checkpoint restores {0}% of your health.
+relic.surgeons_needle.name,Игла хирурга,Surgeon's Needle
+relic.surgeons_needle.rule,Первые удары по слабым местам в каждой комнате не тратят здоровья: {0}.,Your first {0} weak-point hits in every room cost no health.
+relic.locksmiths_thumb.name,Палец взломщика,Locksmith's Thumb
+relic.locksmiths_thumb.rule,Открытие сундука восстанавливает {0}% здоровья.,Opening a chest restores {0}% of your health.
+room.reliquary.title,Реликварий,Reliquary
+skill.belfry_reliquary.name,Реликварий,The Reliquary
+skill.belfry_reliquary.desc,"Комната-реликварий появляется на каждой карте, пока коллекция не будет собрана.",A Reliquary room appears on every map until your collection is full.
+enum.player_stat_type.ReliquaryUnlocked,Реликварий,Reliquary Unlocked
+ui.relic.title,Реликварий,The Reliquary
+ui.relic.counter,"Найдено {0}/{1}, уровни {2}/{3}","{0}/{1} found, {2}/{3} levels"
+ui.relic.back,Назад,Back
+ui.relic.level,Уровень {0},Level {0}
+ui.relic.level_of,Уровень {0} из {1},Level {0} of {1}
+ui.relic.not_found,Ещё не найдена,Not yet found
+ui.relic.next,Далее: {0},Next: {0}
+ui.relic.maxed,Макс.,Maxed
+ui.relic.unknown,???,???
+ui.relic.hint,"Держи, чтобы тянуть. Отпусти, пока цепь цела.",Hold to haul. Ease off before the chain snaps.
+ui.relic.continue,"Нажми, чтобы продолжить",Click to continue
