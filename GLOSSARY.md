@@ -47,7 +47,7 @@ imperatives for buttons ("Играть", "Закрыть"), no "Вы".
 | cat / bat / gecko / squid / orb | кот / летучая мышь / геккон / кальмар / сфера |
 | Berserk | Берсерк |
 | dice / dungeon dice | кости / кости подземелья |
-| vault / altar / curse | хранилище / алтарь / проклятие |
+| vault / altar / curse | сейф / алтарь / проклятие |
 | momentum / streak / lucky | натиск / серия / удачный |
 | backpack / inventory / equipment / loot | рюкзак / инвентарь / снаряжение / добыча (loot title: «Трофеи») |
 | blacksmith | кузнец |

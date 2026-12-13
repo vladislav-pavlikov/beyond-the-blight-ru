@@ -1,5 +1,5 @@
 key,Русский,English
-#version,2026121204
+#version,2026121301
 # Shared button and label text reused across several screens
 ui.common.close,Закрыть,Close
 ui.common.back,Назад,Back
@@ -245,7 +245,7 @@ enum.player_stat_type.GemLuck,Удача самоцветов,Gem Luck
 enum.player_stat_type.EventRoomChance,Шанс комнаты события,Event Room Chance
 enum.player_stat_type.AltarDamageBonus,Бонус урона алтаря,Altar Damage Bonus
 enum.player_stat_type.BargainHealthDiscount,Скидка здоровья в сделках,Bargain Health Discount
-enum.player_stat_type.VaultCoinBonus,Бонус монет хранилища,Vault Coin Bonus
+enum.player_stat_type.VaultCoinBonus,Бонус монет сейфа,Vault Coin Bonus
 enum.player_stat_type.CurseCombatReduction,Ослабление проклятия,Curse Combat Reduction
 enum.player_stat_type.BatOrbHealBonus,Бонус лечения сфер,Bat Orb Heal Bonus
 enum.player_stat_type.ChestCrystalMultiplier,Множитель кристаллов из сундуков,Chest Crystal Multiplier
@@ -536,7 +536,7 @@ ui.gem.energy,ЭНЕРГИЯ САМОЦВЕТОВ  {0} / {1},GEM ENERGY  {0} / {
 ui.gem.next_energy,Следующий меч: энергия {0},Next sword: {0} energy
 ui.gem.max_sword,Максимальный уровень меча,Maximum sword level
 ui.gem.sort,Сортировка: {0},Sort: {0}
-ui.gem.selected_title,{0}\nЭнергия: {1} / {2},{0}\n{1} / {2} energy
+ui.gem.selected_title,{0}\n{1} / энергия: {2},{0}\n{1} / {2} energy
 ui.gem.unequipped_count,Не вставлено: {0}.,{0} unequipped.
 ui.gem.combine_rarity,Объедини 3 в {0}.,Combine 3 into {0}.
 ui.gem.in_socket,В гнезде {0}.,In socket {0}.
@@ -674,9 +674,9 @@ ui.echo.rime.reward,Возрождённые земли открыты,The Reawa
 # Bargain events
 event.bloodaltar.title,Алтарь крови,Blood Altar
 event.bloodaltar.description,Алтарь оживает при твоём приближении.,The altar stirs at your approach.
-event.sealedvault.title,Запечатанное хранилище,Sealed Vault
+event.sealedvault.title,Запечатанный сейф,Sealed Vault
 event.sealedvault.description,За печатью мерцает золото.,Gold glints behind the seal.
-event.corruptedfountain.title,Осквернённый фонтан,Corrupted Fountain
+event.corruptedfountain.title,Порченый фонтан,Corrupted Fountain
 event.corruptedfountain.description,Вода обещает облегчение.,The water promises relief.
 event.bargain.accept,Принять сделку,Accept bargain
 event.bargain.leave,Уйти,Leave
@@ -822,11 +822,11 @@ skill.rime_omenreader.desc,+2% к доле комнат событий на ка
 skill.rime_altarpact.name,Договор с алтарём,Altar Pact
 skill.rime_altarpact.desc,Каждый Алтарь крови даёт +10% урона до конца забега за уровень.,"Each Blood Altar grants 10% more damage for the run, per level."
 skill.rime_thickblood.name,Густая кровь,Thick Blood
-skill.rime_thickblood.desc,Алтари крови и Запечатанные хранилища берут на 15% меньше ОЗ за уровень.,Blood Altars and Sealed Vaults take 15% less health per level.
-skill.rime_vaultcracker.name,Взломщик хранилищ,Vault Cracker
-skill.rime_vaultcracker.desc,Запечатанные хранилища дают на 10 монет больше за уровень.,Sealed Vaults pay 10 more coin drops per level.
+skill.rime_thickblood.desc,Алтари крови и Запечатанные сейфы берут на 15% меньше ОЗ за уровень.,Blood Altars and Sealed Vaults take 15% less health per level.
+skill.rime_vaultcracker.name,Взломщик сейфов,Vault Cracker
+skill.rime_vaultcracker.desc,Запечатанные сейфы дают на 10 монет больше за уровень.,Sealed Vaults pay 10 more coin drops per level.
 skill.rime_cleansedspring.name,Очищенный источник,Cleansed Spring
-skill.rime_cleansedspring.desc,Проклятие Осквернённого фонтана длится на 1 бой меньше за уровень.,The Corrupted Fountain's curse lasts 1 fewer combat per level.
+skill.rime_cleansedspring.desc,Проклятие Порченого фонтана длится на 1 бой меньше за уровень.,The Corrupted Fountain's curse lasts 1 fewer combat per level.
 # Roseglass Hollow skills (Reawakened)
 skill.rose_damagei.name,Больше урона,Damage Up
 skill.rose_damagei.desc,+12000 к базовому урону за уровень.,Adds 12000 base damage per level.

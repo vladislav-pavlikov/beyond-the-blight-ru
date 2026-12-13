@@ -1,5 +1,5 @@
 path,English,key
-#version,2026121201
+#version,2026121301
 # Labels Beyond The Blight ships without localization (English in every language).
 # path = end of the label's GameObject path in the scene; the fix applies only while the label still shows exactly this English text.
 EscMenuContent/Buttons/ResumeBtn/Base/Text (TMP),Resume,ui.esc.resume
@@ -8,6 +8,7 @@ EscMenuContent/Buttons/MainMenuBtn/Base/Text (TMP),Main Menu,ui.esc.main_menu
 EscMenuContent/Buttons/ExitBtn/Base/Text (TMP),Exit Game,ui.esc.exit_game
 UISettingManager/Content/CloseBtn/Base/Text (TMP),Close,ui.common.close
 MapContent/CloseButton/Text,Close,ui.common.close
+Workbench/BackBtn/Base/Text (TMP),Back,ui.common.back
 Workbench/Leather banner/TitleContainer/Title,BLACKSMITH,ui.weapon_upgrade.title
 Upgrade order/Order heading,NEXT COMMISSION,ui.forge.next_commission
 Upgrade order/UpgradeBtn/BtnFace/Text (TMP),Upgrade sword,ui.forge.upgrade_button
